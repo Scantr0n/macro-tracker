@@ -260,7 +260,7 @@
 
   <header>
     <h1>Macro &amp; Weight Tracker</h1>
-    <div class="updated">Updated Nov 27, 2026</div>
+    <div class="updated">Updated Nov 28, 2026</div>
   </header>
 
   <section class="stats">
@@ -437,14 +437,12 @@
     sodium: 2300,
   };
 
-  // Today (Nov 27, Thanksgiving), Food Snap entries: Thanksgiving plate with rolls and Dr Pepper Zero 4:43pm,
-  // small bowl of house special pho at Asia Mall Eden Prairie 4:55pm.
-  // Plate 1000/50/118/35/2535, pho 600/38/75/12/1000.
-  const todayMacros = { calories: 1600, protein: 88, carbs: 193, fat: 47, sodium: 3535 };
+  // Today (Nov 28), Food Snap entries: Thanksgiving leftovers bowl with roll 1:24pm.
+  // Bowl 630/26/80/22.5/1530.
+  const todayMacros = { calories: 630, protein: 26, carbs: 80, fat: 22.5, sodium: 1530 };
 
   const todayFoodLog = [
-    { time: "4:43pm", item: "Thanksgiving plate with rolls and Dr Pepper Zero", detail: "Photo estimate, low confidence, portions guessed: roast turkey with some skin ~4 oz 190 (32g protein), stuffing and cornbread dressing ~1 cup 300, mashed potatoes ~1 cup 240, gravy ~1/2 cup 50, 2 dinner rolls 220, Dr Pepper Zero 0 (catalog). Total 50g protein, 118g carb, 35g fat, ~2,535mg sodium. Sodium flag: stuffing, potatoes and gravy put this plate over the daily line by itself, so expect the next weigh-in up from water", cal: 1000 }, // fs:e-d0bc205b6a8a
-    { time: "4:55pm", item: "House special pho (small bowl of house special pho at a Vietnamese restaurant in Asia Mall, Eden Prairie)", detail: "Catalog entry (special combo pho), 1 bowl: 38g protein, 75g carb, 12g fat, ~1,000mg sodium. A small bowl may run a bit lower; drinking all the broth pushes sodium higher. Sodium flag: over the 900mg single-item line", cal: 600 }, // fs:e-c397716f3abf
+    { time: "1:24pm", item: "Thanksgiving bowl with roll", detail: "Photo estimate, low confidence, portions guessed: stuffing with sausage ~1 cup 250, mashed potatoes with gravy ~3/4 cup 170, turkey ~1.5 oz 60 (11g protein), 1 large dinner roll 150. Total 26g protein, 80g carb, 22.5g fat, ~1,530mg sodium. Sodium flag: the bowl alone is over the 900mg single-item line (stuffing, gravy and roll), so expect the next weigh-in up from water", cal: 630 }, // fs:e-79b30bf5a6a1
   ];
 
   const drinksExercise = [
@@ -565,6 +563,7 @@
     { date: "Nov 24", calories: 1992, protein: 81, carbs: 252, fat: 74, sodium: 3055, note: "Food Snap day: El Monterey beef and bean burrito lunch, a single Rolo, QuikTrip cheese breadsticks (Jack's 330 kcal) with a Diet Dr Pepper, a Cafe Zupas Athlete Bowl dinner with roll and chocolate strawberry (estimate, Zupas numbers not confirmed), Sunkist Zero, Fresca and about 22 oz water, then Drizzilicious s'mores, fun-size Milk Duds and a TJ's Apple Blossom pastry. Right on the calorie line, carbs over (252 g), protein short at 81 g, sodium about 755 mg over (the Zupas bowl plus roll was about 1,300 mg)." }, // fs:e-7bf9e373bd18 fs:e-543b5abbecfb fs:e-459924b5fb08 fs:e-2d58add4208d fs:e-f1b46b4f1cf0 fs:e-a6755cba7f2f
     { date: "Nov 25", calories: 2687, protein: 129, carbs: 260, fat: 119, sodium: 5550, note: "Food Snap day: black home coffee, a Chipotle double chicken burrito with guac and queso plus Diet Dr Pepper (Chipotle posted numbers), a Taco Bell Discovery Luxe Box with Baja Blast Zero, a Michelob Ultra at the Wild game, and fun size Hershey and Milk Duds. Well over on calories (687 over), carbs and fat, protein short at 129 g, sodium about 3,250 mg over (the burrito and the Taco Bell grilled cheese burrito were each over 1,600 mg)." }, // fs:e-fa9b2610a648 fs:e-e79cd4febffe fs:e-1ece880d9704 fs:e-f7cfe98ee1d8 fs:e-94c482cd454c
     { date: "Nov 26", calories: null, protein: null, carbs: null, fat: null, sodium: null, note: "Not logged. No Food Snap entries this day." },
+    { date: "Nov 27", calories: 1600, protein: 88, carbs: 193, fat: 47, sodium: 3535, note: "Thanksgiving, Food Snap day: a Thanksgiving plate (turkey, stuffing and cornbread dressing, mashed potatoes, gravy, 2 rolls) with Dr Pepper Zero, then a small bowl of house special pho at Asia Mall Eden Prairie. Under on calories, carbs and fat, protein short at 88 g, sodium about 1,235 mg over (the plate alone was about 2,535 mg). Expect the next weigh-in up from water." }, // fs:e-d0bc205b6a8a fs:e-c397716f3abf
   ];
 
   // Grocery list built from this week's actual data: every low-sodium day traced back to fresh,
