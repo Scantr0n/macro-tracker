@@ -260,7 +260,7 @@
 
   <header>
     <h1>Macro &amp; Weight Tracker</h1>
-    <div class="updated">Updated Nov 28, 2026</div>
+    <div class="updated">Updated Nov 29, 2026</div>
   </header>
 
   <section class="stats">
@@ -439,10 +439,10 @@
 
   // Today (Nov 28), Food Snap entries: Thanksgiving leftovers bowl with roll 1:24pm.
   // Bowl 630/26/80/22.5/1530.
-  const todayMacros = { calories: 630, protein: 26, carbs: 80, fat: 22.5, sodium: 1530 };
+  const todayMacros = { calories: 585, protein: 22, carbs: 60, fat: 26.5, sodium: 995 };
 
   const todayFoodLog = [
-    { time: "1:24pm", item: "Thanksgiving bowl with roll", detail: "Photo estimate, low confidence, portions guessed: stuffing with sausage ~1 cup 250, mashed potatoes with gravy ~3/4 cup 170, turkey ~1.5 oz 60 (11g protein), 1 large dinner roll 150. Total 26g protein, 80g carb, 22.5g fat, ~1,530mg sodium. Sodium flag: the bowl alone is over the 900mg single-item line (stuffing, gravy and roll), so expect the next weigh-in up from water", cal: 630 }, // fs:e-79b30bf5a6a1
+    { time: "2:59pm", item: "Half Rosa pasta with coffee (Spasso Rosa pasta, about half, with a normal home coffee)", detail: "Mixed, low confidence: Rosa pasta from Spasso about half a restaurant portion 550 kcal (22g protein, 55g carb, 25g fat, ~950mg sodium, estimate from a creamy tomato entree of about 1,100 kcal whole), home coffee K-cup with Forager creamer 35 kcal (catalog). Total 22g protein, 60g carb, 26.5g fat, ~995mg sodium. Sodium flag: the pasta alone is over the 900mg single-item line, so expect the next weigh-in up from water", cal: 585 }, // fs:e-20dd00267126
   ];
 
   const drinksExercise = [
@@ -564,6 +564,7 @@
     { date: "Nov 25", calories: 2687, protein: 129, carbs: 260, fat: 119, sodium: 5550, note: "Food Snap day: black home coffee, a Chipotle double chicken burrito with guac and queso plus Diet Dr Pepper (Chipotle posted numbers), a Taco Bell Discovery Luxe Box with Baja Blast Zero, a Michelob Ultra at the Wild game, and fun size Hershey and Milk Duds. Well over on calories (687 over), carbs and fat, protein short at 129 g, sodium about 3,250 mg over (the burrito and the Taco Bell grilled cheese burrito were each over 1,600 mg)." }, // fs:e-fa9b2610a648 fs:e-e79cd4febffe fs:e-1ece880d9704 fs:e-f7cfe98ee1d8 fs:e-94c482cd454c
     { date: "Nov 26", calories: null, protein: null, carbs: null, fat: null, sodium: null, note: "Not logged. No Food Snap entries this day." },
     { date: "Nov 27", calories: 1600, protein: 88, carbs: 193, fat: 47, sodium: 3535, note: "Thanksgiving, Food Snap day: a Thanksgiving plate (turkey, stuffing and cornbread dressing, mashed potatoes, gravy, 2 rolls) with Dr Pepper Zero, then a small bowl of house special pho at Asia Mall Eden Prairie. Under on calories, carbs and fat, protein short at 88 g, sodium about 1,235 mg over (the plate alone was about 2,535 mg). Expect the next weigh-in up from water." }, // fs:e-d0bc205b6a8a fs:e-c397716f3abf
+    { date: "Nov 28", calories: 630, protein: 26, carbs: 80, fat: 22.5, sodium: 1530, note: "Food Snap day, partial: only one entry logged, a Thanksgiving leftover bowl (sausage stuffing, mashed potatoes with gravy, about 1.5 oz turkey, a dinner roll). Low-confidence photo estimate; sodium over the single-item line from stuffing, gravy and roll." }, // fs:e-79b30bf5a6a1
   ];
 
   // Grocery list built from this week's actual data: every low-sodium day traced back to fresh,
