@@ -260,7 +260,7 @@
 
   <header>
     <h1>Macro &amp; Weight Tracker</h1>
-    <div class="updated">Updated Nov 29, 2026</div>
+    <div class="updated">Updated Nov 30, 2026</div>
   </header>
 
   <section class="stats">
@@ -437,20 +437,12 @@
     sodium: 2300,
   };
 
-  // Today (Nov 29), Food Snap entries: half Rosa pasta with coffee 2:59pm, dinner roll 5:31pm,
-  // chicken rice bowl 7:42pm, corn chips and dip with zero sodas 7:43pm, roll up 7:44pm,
-  // Thanksgiving plate 7:46pm, pumpkin pie with ice cream 10:20pm.
-  // 2840/117/318/119.5/4425.
-  const todayMacros = { calories: 2840, protein: 117, carbs: 318, fat: 119.5, sodium: 4425 };
+  // Today (Nov 30), Food Snap entries: rigatoni lobster bisque with shrimp and A&W Zero 2:42pm.
+  // 690/49/80/18/1415.
+  const todayMacros = { calories: 690, protein: 49, carbs: 80, fat: 18, sodium: 1415 };
 
   const todayFoodLog = [
-    { time: "2:59pm", item: "Half Rosa pasta with coffee (Spasso Rosa pasta, about half, with a normal home coffee)", detail: "Mixed, low confidence: Rosa pasta from Spasso about half a restaurant portion 550 kcal (22g protein, 55g carb, 25g fat, ~950mg sodium, estimate from a creamy tomato entree of about 1,100 kcal whole), home coffee K-cup with Forager creamer 35 kcal (catalog). Total 22g protein, 60g carb, 26.5g fat, ~995mg sodium. Sodium flag: the pasta alone is over the 900mg single-item line, so expect the next weigh-in up from water", cal: 585 }, // fs:e-20dd00267126
-    { time: "5:31pm", item: "Dinner roll (1 roll)", detail: "Estimate, medium confidence: soft white dinner roll about 40 g, 110 kcal, 3g protein, 19g carb, 2.5g fat, ~190mg sodium. No readable label on the bag", cal: 110 }, // fs:e-836d24ab3356
-    { time: "7:42pm", item: "Chicken, rice and black bean bowl", detail: "Estimate from photo, low confidence: brown rice ~1 cup 215, seasoned chicken ~3 oz 150 (24g protein), black beans/corn/tomato/pepper ~1/3 cup 80, sauce ~1 tbsp 40. Total 33g protein, 64g carb, 11.5g fat, ~550mg sodium", cal: 485 }, // fs:e-bc363dcd65d5
-    { time: "7:43pm", item: "Corn chips with street corn dip and zero sodas (about 12 Trader Joe's seasoned corn scoops, ~3 tbsp Aldi street corn dip, A&W Zero and Sunkist Zero cans earlier)", detail: "Mixed, low confidence, no photo: chips ~1 oz 150 kcal, dip 3 tbsp 110 kcal (estimates), A&W Zero 0 kcal 65mg sodium (catalog), Sunkist Zero 0 kcal 45mg sodium (estimate). Total 4g protein, 22g carb, 17g fat, ~520mg sodium", cal: 260 }, // fs:e-7ff6cb21c53d
-    { time: "7:44pm", item: "Chicken bacon ranch roll up (Real Good Foods roll ups, chicken bacon ranch)", detail: "Estimate, low confidence: 1 roll up 150 kcal, 11g protein, 5g carb, 9g fat, ~340mg sodium. No label visible, check the box for exact numbers", cal: 150 }, // fs:e-473542c50ca7
-    { time: "7:46pm", item: "Thanksgiving plate: turkey, stuffing, potatoes, roll", detail: "Estimate from photo, low confidence: turkey ~3 oz 140 (24g protein), stuffing ~1 cup 260 (~700mg sodium), mashed potatoes with butter ~3/4 cup 170, dinner roll 110. Total 35g protein, 76g carb, 25g fat, ~1,490mg sodium. Sodium flag: plate is over the 900mg line, expect the next weigh-in up from water. Separate roll from the 5:31pm entry, counted as its own roll", cal: 680 }, // fs:e-ef8ce22474e7
-    { time: "10:20pm", item: "Pumpkin pie with chocolate ice cream", detail: "Estimate from photo, low confidence: pumpkin pie about 1/8 pie 280 kcal, chocolate ice cream 2 scoops ~1 cup 290 kcal. Total 9g protein, 72g carb, 28g fat, ~340mg sodium", cal: 570 }, // fs:e-ab06bb3b3e48
+    { time: "2:42pm", item: "Rigatoni lobster bisque with shrimp (lobster bisque, not vodka sauce, shrimp for the meat, plus about four more bites)", detail: "Mixed, low confidence: rigatoni about 3.3 oz dry 330 kcal, lobster bisque sauce about 3/4 cup 220 kcal (~990mg sodium), shrimp about 5 oz cooked 140 kcal (30g protein), all portion estimates with about 10% added for the extra bites; A&W Zero Sugar Root Beer 12 oz 0 kcal 65mg sodium (catalog). Total 49g protein, 80g carb, 18g fat, ~1,415mg sodium. Sodium flag: the bowl alone is about 1,350mg, over the 900mg single-item line, so expect the next weigh-in up from water", cal: 690 }, // fs:e-b501c524dc11
   ];
 
   const drinksExercise = [
@@ -573,6 +565,7 @@
     { date: "Nov 26", calories: null, protein: null, carbs: null, fat: null, sodium: null, note: "Not logged. No Food Snap entries this day." },
     { date: "Nov 27", calories: 1600, protein: 88, carbs: 193, fat: 47, sodium: 3535, note: "Thanksgiving, Food Snap day: a Thanksgiving plate (turkey, stuffing and cornbread dressing, mashed potatoes, gravy, 2 rolls) with Dr Pepper Zero, then a small bowl of house special pho at Asia Mall Eden Prairie. Under on calories, carbs and fat, protein short at 88 g, sodium about 1,235 mg over (the plate alone was about 2,535 mg). Expect the next weigh-in up from water." }, // fs:e-d0bc205b6a8a fs:e-c397716f3abf
     { date: "Nov 28", calories: 630, protein: 26, carbs: 80, fat: 22.5, sodium: 1530, note: "Food Snap day, partial: only one entry logged, a Thanksgiving leftover bowl (sausage stuffing, mashed potatoes with gravy, about 1.5 oz turkey, a dinner roll). Low-confidence photo estimate; sodium over the single-item line from stuffing, gravy and roll." }, // fs:e-79b30bf5a6a1
+    { date: "Nov 29", calories: 2840, protein: 117, carbs: 318, fat: 119.5, sodium: 4425, note: "Food Snap day: half a Spasso Rosa pasta with a home coffee, a dinner roll, a chicken rice and black bean bowl, corn chips with street corn dip and zero sodas, a chicken bacon ranch roll up, a Thanksgiving leftover plate, then pumpkin pie with chocolate ice cream. Well over on calories (840 over), carbs and fat, protein short at 117 g, sodium about 2,125 mg over (the pasta and the plate were each over 900 mg). Expect the next weigh-in up from water." }, // fs:e-20dd00267126 fs:e-836d24ab3356 fs:e-bc363dcd65d5 fs:e-7ff6cb21c53d fs:e-473542c50ca7 fs:e-ef8ce22474e7 fs:e-ab06bb3b3e48
   ];
 
   // Grocery list built from this week's actual data: every low-sodium day traced back to fresh,
