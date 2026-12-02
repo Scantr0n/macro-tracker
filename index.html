@@ -260,14 +260,14 @@
 
   <header>
     <h1>Macro &amp; Weight Tracker</h1>
-    <div class="updated">Updated Nov 30, 2026</div>
+    <div class="updated">Updated Dec 1, 2026</div>
   </header>
 
   <section class="stats">
     <div class="stat">
       <div class="label">Current weight</div>
       <div class="value">182.0 lb</div>
-      <div class="sub">Nov 21 morning, SJU scale, same spot. Up 0.2 lb vs Nov 10 and up 1.6 lb vs the 180.4 restart (Nov 4). No readings for the Nov 11 or Nov 18 checkpoints; next is Wed Nov 25 (target 175)</div>
+      <div class="sub">Nov 21 morning, SJU scale, same spot. Up 0.2 lb vs Nov 10 and up 1.6 lb vs the 180.4 restart (Nov 4). No weigh-in since (none for the Nov 11, Nov 18 or Nov 25 checkpoints), so this is the last known reading; next checkpoint is Wed Dec 2 (target 173)</div>
     </div>
     <div class="stat">
       <div class="label">Lost since May 20</div>
@@ -437,16 +437,21 @@
     sodium: 2300,
   };
 
-  // Today (Nov 30), Food Snap entries: rigatoni lobster bisque with shrimp and A&W Zero 2:42pm, rigatoni vodka sauce with chicken 6:36pm.
-  // 1190/74/144/31/2025.
-  const todayMacros = { calories: 1190, protein: 74, carbs: 144, fat: 31, sodium: 2025 };
+  // Today (Dec 1): Food Snap chicken burrito bowl 7:33pm plus Greek yogurt on top, and items Jack told the macro session (2 KIND Minis, Mtn Dew Zero, half cup black coffee, 16 oz water, 1 hr 3v3 basketball).
+  // 616/43/68/20/1025.
+  const todayMacros = { calories: 616, protein: 43, carbs: 68, fat: 20, sodium: 1025 };
 
   const todayFoodLog = [
-    { time: "2:42pm", item: "Rigatoni lobster bisque with shrimp (lobster bisque, not vodka sauce, shrimp for the meat, plus about four more bites)", detail: "Mixed, low confidence: rigatoni about 3.3 oz dry 330 kcal, lobster bisque sauce about 3/4 cup 220 kcal (~990mg sodium), shrimp about 5 oz cooked 140 kcal (30g protein), all portion estimates with about 10% added for the extra bites; A&W Zero Sugar Root Beer 12 oz 0 kcal 65mg sodium (catalog). Total 49g protein, 80g carb, 18g fat, ~1,415mg sodium. Sodium flag: the bowl alone is about 1,350mg, over the 900mg single-item line, so expect the next weigh-in up from water", cal: 690 }, // fs:e-b501c524dc11
-    { time: "6:36pm", item: "Rigatoni with vodka sauce and chicken (small paper bowl)", detail: "Estimate, low confidence: rigatoni cooked about 1.25 cups 270 kcal, creamy tomato vodka sauce about 1/2 cup 160 kcal (catalog sauce numbers, 480mg sodium), chicken about 2 oz 70 kcal (13g protein). Total 25g protein, 64g carb, 13g fat, ~610mg sodium", cal: 500 }, // fs:e-8e34b4cc9783
+    { time: "earlier today", item: "KIND Minis x2, 1 peanut butter and 1 dark chocolate (forgot to log)", detail: "Jack's 90 kcal per bar, about 2.5g protein, 9.5g carb (about 4 to 5g sugar), 5g fat, ~45mg sodium each. Total 5g protein, 19g carb, 10g fat, ~90mg sodium. Estimate from the KIND Minis label range", cal: 180 },
+    { time: "7:33pm", item: "Chicken burrito bowl (Frankly Fresh Chicken Breast Burrito Bowl, 12 oz) with a heaping spoonful of plain nonfat Greek yogurt on top", detail: "Bowl 390 kcal, 30g protein, 46g carb (box front and blurry side panel), fat 10g and sodium ~850mg estimated; Greek yogurt about 1/3 cup 45 kcal, 8g protein, 3g carb, 0 fat, ~25mg sodium (estimate). Total 38g protein, 49g carb, 10g fat, ~875mg sodium. Sodium is just under the 900mg single-item line", cal: 435 }, // fs:e-891f20e8c6ba
   ];
 
   const drinksExercise = [
+    { what: "Black coffee, Dunkin K-Cup, half a cup", detail: "No cream, no sugar. About 1 kcal, ~5mg sodium, roughly 50 to 60mg caffeine" },
+    { what: "Mountain Dew Zero Sugar, 12 oz can", detail: "0 kcal (label 0 to 10), ~55mg sodium, about 68mg caffeine" },
+    { what: "Water, about 16 oz so far", detail: "0 kcal" },
+    { what: "3v3 basketball, about 1 hour", detail: "Moderate to high intensity. Roughly 550 to 650 kcal burned at about 182 lb (estimate, not netted out of the totals)" },
+    { what: "PLANNED: 3v3 basketball again tonight, 9pm", detail: "Not logged yet; add once it is played" },
   ];
 
   // Past days, archived once the calendar rolls over — todayMacros above is always the live day.
@@ -567,6 +572,7 @@
     { date: "Nov 27", calories: 1600, protein: 88, carbs: 193, fat: 47, sodium: 3535, note: "Thanksgiving, Food Snap day: a Thanksgiving plate (turkey, stuffing and cornbread dressing, mashed potatoes, gravy, 2 rolls) with Dr Pepper Zero, then a small bowl of house special pho at Asia Mall Eden Prairie. Under on calories, carbs and fat, protein short at 88 g, sodium about 1,235 mg over (the plate alone was about 2,535 mg). Expect the next weigh-in up from water." }, // fs:e-d0bc205b6a8a fs:e-c397716f3abf
     { date: "Nov 28", calories: 630, protein: 26, carbs: 80, fat: 22.5, sodium: 1530, note: "Food Snap day, partial: only one entry logged, a Thanksgiving leftover bowl (sausage stuffing, mashed potatoes with gravy, about 1.5 oz turkey, a dinner roll). Low-confidence photo estimate; sodium over the single-item line from stuffing, gravy and roll." }, // fs:e-79b30bf5a6a1
     { date: "Nov 29", calories: 2840, protein: 117, carbs: 318, fat: 119.5, sodium: 4425, note: "Food Snap day: half a Spasso Rosa pasta with a home coffee, a dinner roll, a chicken rice and black bean bowl, corn chips with street corn dip and zero sodas, a chicken bacon ranch roll up, a Thanksgiving leftover plate, then pumpkin pie with chocolate ice cream. Well over on calories (840 over), carbs and fat, protein short at 117 g, sodium about 2,125 mg over (the pasta and the plate were each over 900 mg). Expect the next weigh-in up from water." }, // fs:e-20dd00267126 fs:e-836d24ab3356 fs:e-bc363dcd65d5 fs:e-7ff6cb21c53d fs:e-473542c50ca7 fs:e-ef8ce22474e7 fs:e-ab06bb3b3e48
+    { date: "Nov 30", calories: 1190, protein: 74, carbs: 144, fat: 31, sodium: 2025, note: "Food Snap day: rigatoni lobster bisque with shrimp and an A&W Zero at 2:42pm, then a small bowl of rigatoni vodka sauce with chicken at 6:36pm. Well under on calories (810 under), carbs and fat, protein short at 74 g, sodium just under target, but the bisque bowl alone was about 1,350 mg, over the single-item line." }, // fs:e-b501c524dc11 fs:e-8e34b4cc9783
   ];
 
   // Grocery list built from this week's actual data: every low-sodium day traced back to fresh,
