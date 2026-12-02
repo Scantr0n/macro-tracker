@@ -440,23 +440,13 @@
 
   // Today (Dec 1): Food Snap chicken burrito bowl 7:33pm plus Greek yogurt on top, and items Jack told the macro session (2 KIND Minis, Mtn Dew Zero, half cup black coffee, 16 oz water, 1 hr 3v3 basketball).
   // 616/43/68/20/1025 before the seafood pasta; 2026/113/236/63/3180 after the late salmon burgers and rice; 2256/113/242/85/3940 with the Kewpie and sriracha; 1266/73/143/44/2380 after (pasta ~650 per Jack, rest estimated) plus Diet Dr Pepper.
-  const todayMacros = { calories: 2256, protein: 113, carbs: 242, fat: 85, sodium: 3940 };
+  const todayMacros = { calories: 665, protein: 36, carbs: 53, fat: 29.5, sodium: 1180 };
 
   const todayFoodLog = [
-    { time: "earlier today", item: "KIND Minis x2, 1 peanut butter and 1 dark chocolate (forgot to log)", detail: "Jack's 90 kcal per bar, about 2.5g protein, 9.5g carb (about 4 to 5g sugar), 5g fat, ~45mg sodium each. Total 5g protein, 19g carb, 10g fat, ~90mg sodium. Estimate from the KIND Minis label range", cal: 180 },
-    { time: "7:33pm", item: "Chicken burrito bowl (Frankly Fresh Chicken Breast Burrito Bowl, 12 oz) with a heaping spoonful of plain nonfat Greek yogurt on top", detail: "Bowl 390 kcal, 30g protein, 46g carb (box front and blurry side panel), fat 10g and sodium ~850mg estimated; Greek yogurt about 1/3 cup 45 kcal, 8g protein, 3g carb, 0 fat, ~25mg sodium (estimate). Total 38g protein, 49g carb, 10g fat, ~875mg sodium. Sodium is just under the 900mg single-item line", cal: 435 }, // fs:e-891f20e8c6ba
-    { time: "evening", item: "Seafood pasta, the bigger paper bowl of the two", detail: "Jack puts it around 650 kcal (he has had it before). Macros estimated: about 30g protein, 75g carb, 24g fat, ~1,300mg sodium. Estimate, not a label", cal: 650 },
-    { time: "~11:50pm", item: "2 salmon burgers plus a whole pouch of Trader Joe's frozen rice", detail: "Patties about 170 kcal, 16g protein, 9g fat, ~400mg sodium each (Trident-style, estimate). Rice pouch about 2 cups, ~420 kcal, 8g protein, 92g carb, 1g fat, ~0 sodium (estimate from TJ frozen jasmine rice). Total about 760 kcal, 40g protein, 93g carb, 19g fat, ~800mg sodium", cal: 760 },
-    { time: "~midnight", item: "Kewpie mayo and sriracha on the salmon and rice, \"a fair bit\" of each", detail: "Estimated about 2 tbsp Kewpie (~200 kcal, 22g fat, ~160mg sodium) and about 2 tbsp sriracha (~30 kcal, 6g carb, ~600mg sodium). Estimate, amounts not measured", cal: 230 },
+    { time: "2:06pm", item: "2 salmon burgers, 1 cup rice, Kewpie and sriracha drizzle (2 Trader Joe salmon burgers, half the rice pouch, a drizzle of Kewpie and sriracha; corrected from chicken)", detail: "Salmon burgers 2 patties 340 kcal, 32g protein, 4g carb, 18g fat, ~800mg sodium; TJ frozen white rice half pouch (about 1 cup) 210 kcal, 4g protein, 46g carb, 0.5g fat; Kewpie about 1 tbsp 100 kcal, 11g fat, ~80mg sodium; sriracha about 1 tbsp 15 kcal, 3g carb, ~300mg sodium. Total 36g protein, 53g carb, 29.5g fat, ~1,180mg sodium. Estimate (sauce amounts not measured), over the 900mg single-item sodium line", cal: 665 }, // fs:e-56dead1b9e91
   ];
 
   const drinksExercise = [
-    { what: "Black coffee, Dunkin K-Cup, half a cup", detail: "No cream, no sugar. About 1 kcal, ~5mg sodium, roughly 50 to 60mg caffeine" },
-    { what: "Mountain Dew Zero Sugar, 12 oz can", detail: "0 kcal (label 0 to 10), ~55mg sodium, about 68mg caffeine" },
-    { what: "Water, about 48 oz", detail: "16 oz earlier plus about 32 oz this evening. 0 kcal" },
-    { what: "Diet Dr Pepper, 12 oz can", detail: "0 kcal, ~55mg sodium, about 41mg caffeine" },
-    { what: "3v3 basketball, about 1 hour", detail: "Moderate to high intensity. Roughly 550 to 650 kcal burned at about 182 lb (estimate, not netted out of the totals)" },
-    { what: "Basketball again, about 1 more hour (9pm)", detail: "Second hour of the day. Roughly 550 to 650 kcal more, so about 1,100 to 1,300 kcal burned across both sessions (estimate, not netted out of the totals)" },
   ];
 
   // Past days, archived once the calendar rolls over — todayMacros above is always the live day.
@@ -578,6 +568,7 @@
     { date: "Nov 28", calories: 630, protein: 26, carbs: 80, fat: 22.5, sodium: 1530, note: "Food Snap day, partial: only one entry logged, a Thanksgiving leftover bowl (sausage stuffing, mashed potatoes with gravy, about 1.5 oz turkey, a dinner roll). Low-confidence photo estimate; sodium over the single-item line from stuffing, gravy and roll." }, // fs:e-79b30bf5a6a1
     { date: "Nov 29", calories: 2840, protein: 117, carbs: 318, fat: 119.5, sodium: 4425, note: "Food Snap day: half a Spasso Rosa pasta with a home coffee, a dinner roll, a chicken rice and black bean bowl, corn chips with street corn dip and zero sodas, a chicken bacon ranch roll up, a Thanksgiving leftover plate, then pumpkin pie with chocolate ice cream. Well over on calories (840 over), carbs and fat, protein short at 117 g, sodium about 2,125 mg over (the pasta and the plate were each over 900 mg). Expect the next weigh-in up from water." }, // fs:e-20dd00267126 fs:e-836d24ab3356 fs:e-bc363dcd65d5 fs:e-7ff6cb21c53d fs:e-473542c50ca7 fs:e-ef8ce22474e7 fs:e-ab06bb3b3e48
     { date: "Nov 30", calories: 1190, protein: 74, carbs: 144, fat: 31, sodium: 2025, note: "Food Snap day: rigatoni lobster bisque with shrimp and an A&W Zero at 2:42pm, then a small bowl of rigatoni vodka sauce with chicken at 6:36pm. Well under on calories (810 under), carbs and fat, protein short at 74 g, sodium just under target, but the bisque bowl alone was about 1,350 mg, over the single-item line." }, // fs:e-b501c524dc11 fs:e-8e34b4cc9783
+    { date: "Dec 1", calories: 2256, protein: 113, carbs: 242, fat: 85, sodium: 3940, note: "Two hours of basketball day: 2 KIND Minis, a Frankly Fresh chicken burrito bowl with Greek yogurt, the bigger seafood pasta bowl, then late salmon burgers with a whole rice pouch plus Kewpie and sriracha. 256 over on calories, protein short at 113 g, sodium about 1,640 mg over (the pasta was about 1,300 mg). About 1,100 to 1,300 kcal burned at basketball, not netted out." }, // fs:e-891f20e8c6ba
   ];
 
   // Grocery list built from this week's actual data: every low-sodium day traced back to fresh,
