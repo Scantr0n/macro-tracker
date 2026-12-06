@@ -260,7 +260,7 @@
 
   <header>
     <h1>Macro &amp; Weight Tracker</h1>
-    <div class="updated">Updated Dec 4, 2026</div>
+    <div class="updated">Updated Dec 5, 2026</div>
   </header>
 
   <section class="stats">
@@ -440,21 +440,22 @@
 
   // Today (Dec 4, Friday): Jack's words. Half a bottled Frappuccino ~9am, Ippin Ramen lunch ~1pm (taro boba + 3 sushi rolls), Taco Bell dinner ~7pm. Taco Bell numbers are from Taco Bell's own Nutritionix labels (tacobell.com, checked Dec 4) except where marked estimate.
   // Frap 145/5/23/2/70 + boba 450/3/85/10/150 + eel avocado 380/13/56/11/750 + spicy yellowtail 350/14/46/12/600 + salmon avocado 340/13/46/11/500 + soy/wasabi/ginger 20/1/4/0/780 + Cheesy Fiesta Potatoes 240/3/29/12/520 + Soft Taco Supreme 200/9/21/9/520 + Crunchwrap Supreme 530/15/74/20/1210 + Steak Quesadilla 500/26/37/26/1200 + Flamin' Hot Grilled Cheese Burrito 720/26/70/37/1570 + large Baja Blast Zero 15/0/0/0/130.
-  const todayMacros = { calories: 3890, protein: 128, carbs: 491, fat: 150, sodium: 8000 };
+  const todayMacros = { calories: 2725, protein: 85, carbs: 301, fat: 131.5, sodium: 5490 };
 
   const todayFoodLog = [
-    { time: "~9am", item: "Other half of the bottled Starbucks Mocha Frappuccino (13.7oz glass bottle)", detail: "Same as last night's half: ~145 kcal, 5g protein, 23g carb, 2g fat, ~70mg sodium (estimate from the bottle's typical label)", cal: 145 },
-    { time: "~1pm", item: "Ippin Ramen: taro boba milk tea", detail: "Size not stated, assumed a regular 16 to 20oz with tapioca pearls: ~450 kcal, 3g protein, 85g carb, 10g fat, ~150mg sodium (estimate, no published numbers)", cal: 450 },
-    { time: "~1pm", item: "Ippin Ramen: 3 sushi rolls (eel avocado, spicy yellowtail, salmon avocado) + a little soy sauce, wasabi and pickled ginger", detail: "Eel avocado ~380 kcal, 13g protein, 56g carb, 11g fat, ~750mg sodium (eel sauce); spicy yellowtail ~350 kcal, 14g protein, 46g carb, 12g fat, ~600mg sodium (spicy mayo); salmon avocado ~340 kcal, 13g protein, 46g carb, 11g fat, ~500mg sodium; soy sauce ~2 tsp (~600mg sodium) plus wasabi and ginger ~20 kcal, 1g protein, 4g carb, ~180mg sodium. Total ~1,090 kcal, 41g protein, 152g carb, 34g fat, ~2,630mg sodium (all estimates, standard 8 piece rolls with seasoned rice)", cal: 1090 },
-    { time: "~7pm", item: "Taco Bell: Cheesy Fiesta Potatoes (in his build your own box)", detail: "Taco Bell label: 240 kcal, 3g protein, 29g carb, 12g fat, 520mg sodium", cal: 240 },
-    { time: "~7pm", item: "Taco Bell: Soft Taco Supreme (beef)", detail: "Taco Bell label: 200 kcal, 9g protein, 21g carb, 9g fat, 520mg sodium", cal: 200 },
-    { time: "~7pm", item: "Taco Bell: Crunchwrap Supreme", detail: "Taco Bell label: 530 kcal, 15g protein, 74g carb, 20g fat, 1,210mg sodium. Over 900 mg sodium on its own", cal: 530 },
-    { time: "~7pm", item: "Taco Bell: Steak Quesadilla", detail: "500 kcal per tacobell.com; the rest is estimated from the older published 520 kcal breakdown, scaled: 26g protein, 37g carb, 26g fat, ~1,200mg sodium. Over 900 mg sodium on its own", cal: 500 },
-    { time: "~7pm", item: "Taco Bell: Flamin' Hot Grilled Cheese Burrito (comes with seasoned beef)", detail: "Taco Bell label: 720 kcal, 26g protein, 70g carb, 37g fat, 1,570mg sodium. Biggest sodium item of the day", cal: 720 },
+    { time: "4:30pm", item: "10 Bibigo crispy potstickers (beef, pork and vegetable), pan fried", detail: "From the saved Bibigo label, 2 servings of 5: 460 kcal, 20g protein, 64g carb, 12g fat, 1,000mg sodium. Over 900 mg sodium on its own", cal: 460 }, // fs:e-90f8f7860761
+    { time: "4:30pm", item: "Olive oil in the pan for the potstickers, about 1 tbsp per Jack", detail: "From the saved label, 3 x 1 tsp: 120 kcal, 0g protein, 0g carb, 13.5g fat, 0mg sodium", cal: 120 }, // fs:e-feae481eb907
+    { time: "9:38pm", item: "Taco Bell: Cantina Chicken Burrito (dinner, build your own box plus burrito)", detail: "From the saved catalog estimate: 570 kcal, 24g protein, 55g carb, 28g fat, 1,250mg sodium. Over 900 mg sodium on its own", cal: 570 }, // fs:e-bdc0654dccfd
+    { time: "9:38pm", item: "Taco Bell: Crunchwrap Supreme (dinner box)", detail: "From the saved catalog estimate: 530 kcal, 16g protein, 71g carb, 21g fat, 1,200mg sodium. Over 900 mg sodium on its own", cal: 530 }, // fs:e-9452562768a6
+    { time: "9:38pm", item: "Taco Bell: Cheesy Fiesta Potatoes (dinner box)", detail: "From the saved catalog estimate: 240 kcal, 3g protein, 24g carb, 15g fat, 540mg sodium", cal: 240 }, // fs:e-e08ea84c0a7e
+    { time: "9:38pm", item: "Taco Bell: Crunchy Taco Supreme, beef (dinner box)", detail: "From the saved catalog estimate: 190 kcal, 8g protein, 15g carb, 11g fat, 340mg sodium", cal: 190 }, // fs:e-e490d9155dde
+    { time: "9:38pm", item: "Taco Bell: Beefy Potato Loaded Griller (dinner box)", detail: "From the saved catalog estimate: 480 kcal, 14g protein, 50g carb, 25g fat, 1,050mg sodium. Over 900 mg sodium on its own", cal: 480 }, // fs:e-d4f02558693b
   ];
 
   const drinksExercise = [
-    { what: "MTN DEW Baja Blast Zero Sugar, large 30oz (Taco Bell, ~7pm)", detail: "Taco Bell label: 15 kcal, ~130mg sodium, counted in the totals above" },
+    { what: "Home coffee 1 of 2, Caribou blend K-cup with Chobani creamer (logged 4:30pm)", detail: "From the saved catalog estimate: 60 kcal, 0g protein, 9g carb, 3g fat, 10mg sodium, counted in the totals above" }, // fs:e-b0f6ee3c4d61
+    { what: "Home coffee 2 of 2, Caribou blend K-cup with Chobani creamer (logged 4:30pm)", detail: "From the saved catalog estimate: 60 kcal, 0g protein, 9g carb, 3g fat, 10mg sodium, counted in the totals above" }, // fs:e-f4194964d7ab
+    { what: "MTN DEW Baja Blast Zero Sugar, large (Taco Bell, 9:38pm)", detail: "From the saved catalog estimate: 15 kcal, 4g carb, 90mg sodium, counted in the totals above" }, // fs:e-99520408fd71
     { what: "Water", detail: "amount not reported" },
     { what: "Exercise", detail: "none reported today" },
   ];
@@ -581,6 +582,7 @@
     { date: "Dec 1", calories: 2256, protein: 113, carbs: 242, fat: 85, sodium: 3940, note: "Two hours of basketball day: 2 KIND Minis, a Frankly Fresh chicken burrito bowl with Greek yogurt, the bigger seafood pasta bowl, then late salmon burgers with a whole rice pouch plus Kewpie and sriracha. 256 over on calories, protein short at 113 g, sodium about 1,640 mg over (the pasta was about 1,300 mg). About 1,100 to 1,300 kcal burned at basketball, not netted out." }, // fs:e-891f20e8c6ba
     { date: "Dec 2", calories: 2465, protein: 136, carbs: 208, fat: 71, sodium: 3535, note: "Salmon burgers twice (2:06pm and 6:33pm) with rice, Kewpie and sriracha, 2 bites of seafood pasta, then late a Frankly Fresh chicken burrito bowl, a Nurri vanilla protein shake and a big mug (about 32oz) of Sweet Child of Vine at Sal's trivia night. 465 over on calories (the beer was about 585), protein strong at 136 g, sodium about 1,235 mg over. Water about 32oz." },
     { date: "Dec 3", calories: 1965, protein: 77, carbs: 218, fat: 87, sodium: 3900, note: "Meeting lunch at the Reef, two bars, a Sexton dinner (mashed potato bowl with nuggets plus crinkle fries), then half a bottled Mocha Frappuccino. Just under on calories, protein short at 77 g, carbs and fat over, sodium about 1,600 mg over. Pickleball about 1 hour (~350 kcal, not netted out). Water only about 16oz." },
+    { date: "Dec 4", calories: 3890, protein: 128, carbs: 491, fat: 150, sodium: 8000, note: "Other half of the bottled Mocha Frappuccino, an Ippin Ramen lunch (3 sushi rolls plus a taro boba milk tea), then a big Taco Bell dinner (Crunchwrap Supreme, Steak Quesadilla, Flamin' Hot Grilled Cheese Burrito, Soft Taco Supreme, Cheesy Fiesta Potatoes, Baja Blast Zero). 1,890 over on calories, protein short at 128 g, sodium about 5,700 mg over (soy sauce and eel sauce at lunch plus three Taco Bell items over 900 mg). Expect a water bump on the next weigh-in, not fat. No exercise reported" },
   ];
 
   // Grocery list built from this week's actual data: every low-sodium day traced back to fresh,
