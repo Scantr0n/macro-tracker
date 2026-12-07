@@ -260,7 +260,7 @@
 
   <header>
     <h1>Macro &amp; Weight Tracker</h1>
-    <div class="updated">Updated Dec 6, 2026</div>
+    <div class="updated">Updated Dec 7, 2026</div>
   </header>
 
   <section class="stats">
@@ -438,21 +438,16 @@
     sodium: 2300,
   };
 
-  // Today (Dec 6, Sunday): from Food Snap. App estimates, plus the salmon burger label.
-  // Cappuccino 100/5.5/8/5.5/70 + Panda Express plate 915/39/103.5/43.5/2205
-  // + salmon burger bowl 835/37.5/104/28.5/935 + meringues 90/1/22/0/15.
-  const todayMacros = { calories: 1940, protein: 83, carbs: 237.5, fat: 77.5, sodium: 3225 };
+  // Today (Dec 7, Monday): from Food Snap. App estimate.
+  // Egg fried rice 608/48.6/70.5/13.3/886.
+  const todayMacros = { calories: 608, protein: 48.6, carbs: 70.5, fat: 13.3, sodium: 886 };
 
   const todayFoodLog = [
-    { time: "3:16pm", item: "Panda Express plate: half fried rice, half chow mein, mushroom chicken and broccoli chicken, water", detail: "Estimate (medium confidence): sides 515 kcal, mushroom chicken 220, broccoli chicken 180. Total 915 kcal, 39g protein, 103.5g carb, 43.5g fat, 2,205mg sodium. Over 900 mg sodium on its own, so a higher next weigh-in would likely be water, not fat", cal: 915 }, // fs:e-aa3c4de0726f
-    { time: "7:54pm", item: "Salmon burgers, rice, seaweed, sriracha mayo: 2 teriyaki salmon burgers, 1 TJ white rice pouch, 1 small seaweed pack", detail: "Burgers from the Fremont Fish Market label (280 kcal, 28g protein for 2), rice 420 kcal as given by Jack, seaweed 30, Kewpie mayo about 1 tbsp 100, sriracha 5. Total 835 kcal, 37.5g protein, 104g carb, 28.5g fat, 935mg sodium", cal: 835 }, // fs:e-973da10c5444
-    { time: "8:10pm", item: "4 Trader Joe's vanilla meringues", detail: "90 kcal for 4 as given by Jack (medium confidence). 1g protein, 22g carb, 0g fat, 15mg sodium", cal: 90 }, // fs:e-42ff8bc54eb9
+    { time: "12:27pm", item: "Egg fried rice: 2 eggs, 1 cup egg whites, 1 cup TJ jasmine rice, 1 onion, half bag broccoli, low sodium soy, avocado spray, sriracha (no seaweed)", detail: "Estimate (medium confidence, saved rice and sriracha rows plus standard values): rice 210 kcal, egg whites 126, eggs 143, onion 44, broccoli 55, soy 5, spray 20, sriracha 5. Total 608 kcal, 48.6g protein, 70.5g carb, 13.3g fat, 886mg sodium", cal: 608 }, // fs:e-08cce2927ee7
   ];
 
   const drinksExercise = [
-    { what: "Small cappuccino, whole milk, about 8 oz (Spyhouse Coffee, logged 3:16pm)", detail: "Estimate: 100 kcal, 5.5g protein, 8g carb, 5.5g fat, 70mg sodium, counted in the totals above" }, // fs:e-312d9ab8bf51
-    { what: "Water", detail: "with lunch, amount not reported" },
-    { what: "Exercise", detail: "none reported today" },
+    { what: "Exercise", detail: "none reported yet today" },
   ];
 
   // Past days, archived once the calendar rolls over — todayMacros above is always the live day.
@@ -579,6 +574,7 @@
     { date: "Dec 3", calories: 1965, protein: 77, carbs: 218, fat: 87, sodium: 3900, note: "Meeting lunch at the Reef, two bars, a Sexton dinner (mashed potato bowl with nuggets plus crinkle fries), then half a bottled Mocha Frappuccino. Just under on calories, protein short at 77 g, carbs and fat over, sodium about 1,600 mg over. Pickleball about 1 hour (~350 kcal, not netted out). Water only about 16oz." },
     { date: "Dec 4", calories: 3890, protein: 128, carbs: 491, fat: 150, sodium: 8000, note: "Other half of the bottled Mocha Frappuccino, an Ippin Ramen lunch (3 sushi rolls plus a taro boba milk tea), then a big Taco Bell dinner (Crunchwrap Supreme, Steak Quesadilla, Flamin' Hot Grilled Cheese Burrito, Soft Taco Supreme, Cheesy Fiesta Potatoes, Baja Blast Zero). 1,890 over on calories, protein short at 128 g, sodium about 5,700 mg over (soy sauce and eel sauce at lunch plus three Taco Bell items over 900 mg). Expect a water bump on the next weigh-in, not fat. No exercise reported" },
     { date: "Dec 5", calories: 2725, protein: 85, carbs: 301, fat: 131.5, sodium: 5490, note: "Food Snap day: 10 pan fried Bibigo potstickers with about 1 tbsp olive oil, 2 home coffees with creamer, then a Taco Bell dinner box (Cantina Chicken Burrito, Crunchwrap Supreme, Beefy Potato Loaded Griller, Cheesy Fiesta Potatoes, Crunchy Taco Supreme, large Baja Blast Zero). 725 over on calories, protein short at 85 g, sodium about 3,190 mg over. Expect a water bump on the next weigh-in, not fat. No exercise reported." }, // fs:e-90f8f7860761 fs:e-feae481eb907 fs:e-bdc0654dccfd fs:e-9452562768a6 fs:e-e08ea84c0a7e fs:e-e490d9155dde fs:e-d4f02558693b fs:e-b0f6ee3c4d61 fs:e-f4194964d7ab fs:e-99520408fd71
+    { date: "Dec 6", calories: 1940, protein: 83, carbs: 237.5, fat: 77.5, sodium: 3225, note: "Food Snap day: a small Spyhouse cappuccino, a Panda Express plate (half fried rice, half chow mein, mushroom chicken, broccoli chicken), 2 teriyaki salmon burgers with a white rice pouch, seaweed and sriracha mayo, then 4 vanilla meringues. 60 under on calories, protein short at 83 g, carbs and fat over, sodium about 925 mg over. A higher next weigh-in would likely be water, not fat. No exercise reported." }, // fs:e-312d9ab8bf51 fs:e-aa3c4de0726f fs:e-973da10c5444 fs:e-42ff8bc54eb9
   ];
 
   // Grocery list built from this week's actual data: every low-sodium day traced back to fresh,
