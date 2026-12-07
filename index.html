@@ -438,12 +438,15 @@
     sodium: 2300,
   };
 
-  // Today (Dec 6, Sunday): from Food Snap. Both numbers are the app's estimates, not labels.
-  // Cappuccino 100/5.5/8/5.5/70 + Panda Express plate 915/39/103.5/43.5/2205.
-  const todayMacros = { calories: 1015, protein: 44.5, carbs: 111.5, fat: 49, sodium: 2275 };
+  // Today (Dec 6, Sunday): from Food Snap. App estimates, plus the salmon burger label.
+  // Cappuccino 100/5.5/8/5.5/70 + Panda Express plate 915/39/103.5/43.5/2205
+  // + salmon burger bowl 835/37.5/104/28.5/935 + meringues 90/1/22/0/15.
+  const todayMacros = { calories: 1940, protein: 83, carbs: 237.5, fat: 77.5, sodium: 3225 };
 
   const todayFoodLog = [
     { time: "3:16pm", item: "Panda Express plate: half fried rice, half chow mein, mushroom chicken and broccoli chicken, water", detail: "Estimate (medium confidence): sides 515 kcal, mushroom chicken 220, broccoli chicken 180. Total 915 kcal, 39g protein, 103.5g carb, 43.5g fat, 2,205mg sodium. Over 900 mg sodium on its own, so a higher next weigh-in would likely be water, not fat", cal: 915 }, // fs:e-aa3c4de0726f
+    { time: "7:54pm", item: "Salmon burgers, rice, seaweed, sriracha mayo: 2 teriyaki salmon burgers, 1 TJ white rice pouch, 1 small seaweed pack", detail: "Burgers from the Fremont Fish Market label (280 kcal, 28g protein for 2), rice 420 kcal as given by Jack, seaweed 30, Kewpie mayo about 1 tbsp 100, sriracha 5. Total 835 kcal, 37.5g protein, 104g carb, 28.5g fat, 935mg sodium", cal: 835 }, // fs:e-973da10c5444
+    { time: "8:10pm", item: "4 Trader Joe's vanilla meringues", detail: "90 kcal for 4 as given by Jack (medium confidence). 1g protein, 22g carb, 0g fat, 15mg sodium", cal: 90 }, // fs:e-42ff8bc54eb9
   ];
 
   const drinksExercise = [
