@@ -260,7 +260,7 @@
 
   <header>
     <h1>Macro &amp; Weight Tracker</h1>
-    <div class="updated">Updated Dec 7, 2026</div>
+    <div class="updated">Updated Dec 8, 2026</div>
   </header>
 
   <section class="stats">
@@ -438,21 +438,17 @@
     sodium: 2300,
   };
 
-  // Today (Dec 7, Monday): from Food Snap. App estimate.
-  // Egg fried rice 608/48.6/70.5/13.3/886.
-  // Plus late night: crispy bar, whole alfredo pizza, cupcakes, Propel, Bubblr.
-  const todayMacros = { calories: 2548, protein: 110.6, carbs: 312.5, fat: 90.3, sodium: 4916 };
+  // Today (Dec 8, Tuesday): from Food Snap. App estimates.
+  const todayMacros = { calories: 1509, protein: 137, carbs: 125, fat: 49.5, sodium: 3090 };
 
   const todayFoodLog = [
-    { time: "12:27pm", item: "Egg fried rice: 2 eggs, 1 cup egg whites, 1 cup TJ jasmine rice, 1 onion, half bag broccoli, low sodium soy, avocado spray, sriracha (no seaweed)", detail: "Estimate (medium confidence, saved rice and sriracha rows plus standard values): rice 210 kcal, egg whites 126, eggs 143, onion 44, broccoli 55, soy 5, spray 20, sriracha 5. Total 608 kcal, 48.6g protein, 70.5g carb, 13.3g fat, 886mg sodium", cal: 608 }, // fs:e-08cce2927ee7
-    { time: "12:00am", item: "Peanut butter crispy bar", detail: "Best Maid bar, 1 bar (3 oz). 380 kcal from the package front badge, the rest estimated: 7g protein, 52g carb, 16g fat, 200mg sodium. Eaten late night, counted on Dec 7", cal: 380 }, // fs:e-e9683e1e3eb4
-    { time: "12:53am", item: "Whole chicken alfredo pizza: Mama Cozzi's Rising Crust (Aldi), all 4 servings", detail: "Calories from the Nov 9 box read, the rest estimated: 1160 kcal, 52g protein, 128g carb, 48g fat, 3200mg sodium. High sodium, so a higher next weigh-in would likely be water. Time is when it was logged", cal: 1160 }, // fs:e-42ab7f264626
-    { time: "12:53am", item: "Mrs. Freshley's chocolate cupcakes, 1 package (2 cupcakes)", detail: "Estimate from an online listing: 400 kcal, 3g protein, 62g carb, 13g fat, 400mg sodium. Time is when it was logged", cal: 400 }, // fs:e-5b9028564933
+    { time: "7:20pm", item: "Chipotle bowl: steak + chicken, white rice, pico, corn salsa, guacamole, green tomatillo salsa", detail: "Estimate (medium confidence) from Chipotle menu components with double protein: steak 150, chicken 180, rice 210, pico 25, corn salsa 80, guac 230, tomatillo 15. Total 890 kcal, 62g protein, 73g carb, 40.5g fat, 2500mg sodium. Over the single-item sodium line, so a higher next weigh-in would likely be water", cal: 890 }, // fs:e-a53445d4e17a
+    { time: "10:05pm", item: "Homemade chicken rice bowl: 1 cup white rice, half a steam bag of broccoli, about 8 oz cooked air fried chicken breast", detail: "From the saved 8 oz chicken rice bowl in the catalog (high confidence): 615 kcal, 75g protein, 51g carb, 9g fat, 390mg sodium", cal: 615 }, // fs:e-a6ca1f8ca23f
   ];
 
   const drinksExercise = [
-    { what: "Propel berry", detail: "1 bottle. Estimate: 0 kcal, 230mg sodium" }, // fs:e-691de6ea8426
-    { what: "Bubblr peach sparkling water", detail: "1 can. Estimate: 0 kcal, 0mg sodium" }, // fs:e-780d6eee4184
+    { what: "Orange konjac jelly drink", detail: "1 pouch. Jack's number: 4 kcal, about 1g carb, 10mg sodium" }, // fs:e-3d0eddb9d2ac
+    { what: "Propel berry", detail: "1 bottle, 16.9 oz. Label based: 0 kcal, 190mg sodium" }, // fs:e-ccf3a67778ca
     { what: "Exercise", detail: "none reported yet today" },
   ];
 
@@ -581,6 +577,7 @@
     { date: "Dec 4", calories: 3890, protein: 128, carbs: 491, fat: 150, sodium: 8000, note: "Other half of the bottled Mocha Frappuccino, an Ippin Ramen lunch (3 sushi rolls plus a taro boba milk tea), then a big Taco Bell dinner (Crunchwrap Supreme, Steak Quesadilla, Flamin' Hot Grilled Cheese Burrito, Soft Taco Supreme, Cheesy Fiesta Potatoes, Baja Blast Zero). 1,890 over on calories, protein short at 128 g, sodium about 5,700 mg over (soy sauce and eel sauce at lunch plus three Taco Bell items over 900 mg). Expect a water bump on the next weigh-in, not fat. No exercise reported" },
     { date: "Dec 5", calories: 2725, protein: 85, carbs: 301, fat: 131.5, sodium: 5490, note: "Food Snap day: 10 pan fried Bibigo potstickers with about 1 tbsp olive oil, 2 home coffees with creamer, then a Taco Bell dinner box (Cantina Chicken Burrito, Crunchwrap Supreme, Beefy Potato Loaded Griller, Cheesy Fiesta Potatoes, Crunchy Taco Supreme, large Baja Blast Zero). 725 over on calories, protein short at 85 g, sodium about 3,190 mg over. Expect a water bump on the next weigh-in, not fat. No exercise reported." }, // fs:e-90f8f7860761 fs:e-feae481eb907 fs:e-bdc0654dccfd fs:e-9452562768a6 fs:e-e08ea84c0a7e fs:e-e490d9155dde fs:e-d4f02558693b fs:e-b0f6ee3c4d61 fs:e-f4194964d7ab fs:e-99520408fd71
     { date: "Dec 6", calories: 1940, protein: 83, carbs: 237.5, fat: 77.5, sodium: 3225, note: "Food Snap day: a small Spyhouse cappuccino, a Panda Express plate (half fried rice, half chow mein, mushroom chicken, broccoli chicken), 2 teriyaki salmon burgers with a white rice pouch, seaweed and sriracha mayo, then 4 vanilla meringues. 60 under on calories, protein short at 83 g, carbs and fat over, sodium about 925 mg over. A higher next weigh-in would likely be water, not fat. No exercise reported." }, // fs:e-312d9ab8bf51 fs:e-aa3c4de0726f fs:e-973da10c5444 fs:e-42ff8bc54eb9
+    { date: "Dec 7", calories: 2548, protein: 110.6, carbs: 312.5, fat: 90.3, sodium: 4916, note: "Food Snap day: egg fried rice at lunch, then late night a Best Maid peanut butter crispy bar, a whole Mama Cozzi's chicken alfredo pizza and 2 chocolate cupcakes, with a Propel and a Bubblr. 548 over on calories, protein short at 111 g, carbs over, sodium about 2,615 mg over (the pizza alone was about 3,200 mg). A higher next weigh-in would likely be water, not fat. No exercise reported." }, // fs:e-08cce2927ee7 fs:e-e9683e1e3eb4 fs:e-42ab7f264626 fs:e-5b9028564933 fs:e-691de6ea8426 fs:e-780d6eee4184
   ];
 
   // Grocery list built from this week's actual data: every low-sodium day traced back to fresh,
