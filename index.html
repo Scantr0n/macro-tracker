@@ -260,7 +260,7 @@
 
   <header>
     <h1>Macro &amp; Weight Tracker</h1>
-    <div class="updated">Updated Dec 8, 2026</div>
+    <div class="updated">Updated Dec 9, 2026</div>
   </header>
 
   <section class="stats">
@@ -439,16 +439,19 @@
   };
 
   // Today (Dec 8, Tuesday): from Food Snap. App estimates.
-  const todayMacros = { calories: 1509, protein: 137, carbs: 125, fat: 49.5, sodium: 3090 };
+  const todayMacros = { calories: 3075, protein: 182, carbs: 334.5, fat: 107.5, sodium: 3912 };
 
   const todayFoodLog = [
-    { time: "7:20pm", item: "Chipotle bowl: steak + chicken, white rice, pico, corn salsa, guacamole, green tomatillo salsa", detail: "Estimate (medium confidence) from Chipotle menu components with double protein: steak 150, chicken 180, rice 210, pico 25, corn salsa 80, guac 230, tomatillo 15. Total 890 kcal, 62g protein, 73g carb, 40.5g fat, 2500mg sodium. Over the single-item sodium line, so a higher next weigh-in would likely be water", cal: 890 }, // fs:e-a53445d4e17a
-    { time: "10:05pm", item: "Homemade chicken rice bowl: 1 cup white rice, half a steam bag of broccoli, about 8 oz cooked air fried chicken breast", detail: "From the saved 8 oz chicken rice bowl in the catalog (high confidence): 615 kcal, 75g protein, 51g carb, 9g fat, 390mg sodium", cal: 615 }, // fs:e-a6ca1f8ca23f
+    { time: "2:15pm", item: "Beef, egg and sweet potato rice bowl with sriracha and water", detail: "From labels plus estimate (high confidence): 8.9 oz raw 96/4 ground beef, 1 cup white rice, 2 over easy eggs, 1 cup air fried sweet potatoes with carrot, oil spray, sriracha. Total 758 kcal, 70g protein, 64g carb, 22.5g fat, 717mg sodium", cal: 758 }, // fs:e-d2a2ef915b64
+    { time: "4:27pm", item: "2 hard boiled eggs from Sexton with a little sriracha", detail: "Estimate (high confidence), Jack's 120 kcal for the eggs plus sriracha. Total 122 kcal, 12g protein, 1g carb, 8g fat, 175mg sodium", cal: 122 }, // fs:e-9136bb3352a4
+    { time: "9:40pm", item: "Banana pudding (afternoon)", detail: "Estimate (low confidence), 1 cup. Total 280 kcal, 5g protein, 45g carb, 9g fat, 250mg sodium", cal: 280 }, // fs:e-d88e32c9f21b
+    { time: "9:40pm", item: "Panda Express plate: Cantonese BBQ brisket and teriyaki chicken, half chow mein, half rice", detail: "Estimate (medium confidence): brisket 410, teriyaki chicken 275, chow mein 255, rice 190. Over the single-item sodium line, so a higher next weigh-in would likely be water. Total 1130 kcal, 87g protein, 105.5g carb, 39g fat, 2000mg sodium", cal: 1130 }, // fs:e-c63fb6718220
+    { time: "9:40pm", item: "Cloverhill classic glazed donuts, 2-pack", detail: "Estimate (medium confidence). Total 380 kcal, 4g protein, 52g carb, 16g fat, 400mg sodium", cal: 380 }, // fs:e-311dd4791c99
+    { time: "9:40pm", item: "Mrs. Freshley's chocolate cupcakes, 1 pack of 2", detail: "Estimate (medium confidence). Total 400 kcal, 4g protein, 66g carb, 13g fat, 360mg sodium", cal: 400 }, // fs:e-2b83625a8991
   ];
 
   const drinksExercise = [
-    { what: "Orange konjac jelly drink", detail: "1 pouch. Jack's number: 4 kcal, about 1g carb, 10mg sodium" }, // fs:e-3d0eddb9d2ac
-    { what: "Propel berry", detail: "1 bottle, 16.9 oz. Label based: 0 kcal, 190mg sodium" }, // fs:e-ccf3a67778ca
+    { what: "Bubbl'r peach sparkling water", detail: "1 can. Estimate: 5 kcal, 1g carb, 10mg sodium" }, // fs:e-7008d529df6a
     { what: "Exercise", detail: "none reported yet today" },
   ];
 
@@ -578,6 +581,7 @@
     { date: "Dec 5", calories: 2725, protein: 85, carbs: 301, fat: 131.5, sodium: 5490, note: "Food Snap day: 10 pan fried Bibigo potstickers with about 1 tbsp olive oil, 2 home coffees with creamer, then a Taco Bell dinner box (Cantina Chicken Burrito, Crunchwrap Supreme, Beefy Potato Loaded Griller, Cheesy Fiesta Potatoes, Crunchy Taco Supreme, large Baja Blast Zero). 725 over on calories, protein short at 85 g, sodium about 3,190 mg over. Expect a water bump on the next weigh-in, not fat. No exercise reported." }, // fs:e-90f8f7860761 fs:e-feae481eb907 fs:e-bdc0654dccfd fs:e-9452562768a6 fs:e-e08ea84c0a7e fs:e-e490d9155dde fs:e-d4f02558693b fs:e-b0f6ee3c4d61 fs:e-f4194964d7ab fs:e-99520408fd71
     { date: "Dec 6", calories: 1940, protein: 83, carbs: 237.5, fat: 77.5, sodium: 3225, note: "Food Snap day: a small Spyhouse cappuccino, a Panda Express plate (half fried rice, half chow mein, mushroom chicken, broccoli chicken), 2 teriyaki salmon burgers with a white rice pouch, seaweed and sriracha mayo, then 4 vanilla meringues. 60 under on calories, protein short at 83 g, carbs and fat over, sodium about 925 mg over. A higher next weigh-in would likely be water, not fat. No exercise reported." }, // fs:e-312d9ab8bf51 fs:e-aa3c4de0726f fs:e-973da10c5444 fs:e-42ff8bc54eb9
     { date: "Dec 7", calories: 2548, protein: 110.6, carbs: 312.5, fat: 90.3, sodium: 4916, note: "Food Snap day: egg fried rice at lunch, then late night a Best Maid peanut butter crispy bar, a whole Mama Cozzi's chicken alfredo pizza and 2 chocolate cupcakes, with a Propel and a Bubblr. 548 over on calories, protein short at 111 g, carbs over, sodium about 2,615 mg over (the pizza alone was about 3,200 mg). A higher next weigh-in would likely be water, not fat. No exercise reported." }, // fs:e-08cce2927ee7 fs:e-e9683e1e3eb4 fs:e-42ab7f264626 fs:e-5b9028564933 fs:e-691de6ea8426 fs:e-780d6eee4184
+    { date: "Dec 8", calories: 2164, protein: 180, carbs: 179, fat: 79.5, sodium: 4470, note: "Food Snap day: a Chipotle steak and chicken bowl, a homemade chicken rice bowl, an egglife chicken wrap, Kwik Trip fried chicken, a Vitaminwater, a konjac drink and a Propel. 164 over on calories, protein nearly on target at 180 g, carbs and fat a bit over, sodium about 2,170 mg over (the Chipotle bowl was about 2,500 mg). A higher next weigh-in would likely be water, not fat. No exercise reported." }, // fs:e-a53445d4e17a fs:e-a6ca1f8ca23f fs:e-3d0eddb9d2ac fs:e-ccf3a67778ca fs:e-f432a2317a84 fs:e-a9d8eeff1559 fs:e-f92394222e21
   ];
 
   // Grocery list built from this week's actual data: every low-sodium day traced back to fresh,
