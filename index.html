@@ -260,7 +260,7 @@
 
   <header>
     <h1>Macro &amp; Weight Tracker</h1>
-    <div class="updated">Updated Dec 10, 2026</div>
+    <div class="updated">Updated Dec 11, 2026</div>
   </header>
 
   <section class="stats">
@@ -438,20 +438,17 @@
     sodium: 2300,
   };
 
-  // Today (Dec 10, Thursday): from Food Snap. App estimates and labels.
-  const todayMacros = { calories: 1848, protein: 118.5, carbs: 245, fat: 43.3, sodium: 2809 };
+  // Today (Dec 11, Friday): from Food Snap. App estimates and labels.
+  const todayMacros = { calories: 1117, protein: 47, carbs: 103, fat: 55, sodium: 1962 };
 
   const todayFoodLog = [
-    { time: "3:45pm", item: "Beef, sweet potato, rice and tortilla plate (rest of the Dec 9 Aldi 96/4 batch, may not have finished it all)", detail: "Saved rows plus estimate (medium confidence), counted in full: 8.9 oz raw 96/4 ground beef 312, 1 cup sweet potato and carrot 150, 1 cup white rice 210, 2 Carb Wise tortillas 120, Greek yogurt 29, sriracha and pineapple habanero sauce 10. Total 831 kcal, 74.5g protein, 92g carb, 15.9g fat, 1113mg sodium", cal: 831 }, // fs:e-122dad69e96b
-    { time: "4:07pm", item: "Banana", detail: "From the catalog (medium confidence), 1 medium. Total 105 kcal, 1g protein, 27g carb, 0.4g fat, 1mg sodium", cal: 105 }, // fs:e-7c56c09e15bf
-    { time: "8:47pm", item: "Market Sandwich Buffalo Style Chicken Wrap, whole package", detail: "From the label (high confidence), 8.6 oz, 2 halves. Over the single-item sodium line, so a higher next weigh-in would likely be water. Total 530 kcal, 32g protein, 61g carb, 19g fat, 1520mg sodium", cal: 530 }, // fs:e-7c8bf5cb3da3
+    { time: "10:21pm", item: "SJU buffalo chicken sub (6 inch toasted roll, grilled buffalo chicken about 3 oz, provolone, lettuce, onion, about 1 tbsp ranch)", detail: "Estimate (medium confidence) built from the parts. Over the single-item sodium line, so a higher next weigh-in would likely be water. Total 545 kcal, 40g protein, 51g carb, 18g fat, 1262mg sodium", cal: 545 }, // fs:e-36cd68c2208c
+    { time: "10:21pm", item: "SJU corn tortilla chips with street corn dip (Jack: dip about 400 kcal, 500 total)", detail: "Jack's number (medium confidence). Total 500 kcal, 7g protein, 33g carb, 37g fat, 680mg sodium", cal: 500 }, // fs:e-ff1d764a9610
   ];
 
   const drinksExercise = [
-    { what: "Black coffee", detail: "About 10 oz. From the catalog: 2 kcal, 5mg sodium" }, // fs:e-8e6b3a48cf6c
-    { what: "Tiramisu cold brew with sweet cold foam, SJU library", detail: "12 oz. Estimate (low confidence): 110 kcal, 1g protein, 19g carb, 3.5g fat, 30mg sodium" }, // fs:e-6aa598a3adca
-    { what: "Water", detail: "About 22 oz as of the afternoon" }, // fs:e-e659778dadb3
-    { what: "Starbucks Mocha Frappuccino bottle", detail: "13.7 fl oz. From the label: 270 kcal, 10g protein, 46g carb, 4.5g fat, 140mg sodium" }, // fs:e-d4a16756d71c
+    { what: "Black coffee", detail: "1 K-cup, nothing added. From the catalog: 2 kcal, 5mg sodium" }, // fs:e-2e8205478d66
+    { what: "Brisk Sweet Iced Tea, 12 fl oz can", detail: "From the label: 70 kcal, 0g protein, 19g carb, 0g fat, about 15mg sodium (sodium estimated)" }, // fs:e-1e3745ded98e
     { what: "Exercise", detail: "none reported yet today" },
   ];
 
@@ -583,6 +580,7 @@
     { date: "Dec 7", calories: 2548, protein: 110.6, carbs: 312.5, fat: 90.3, sodium: 4916, note: "Food Snap day: egg fried rice at lunch, then late night a Best Maid peanut butter crispy bar, a whole Mama Cozzi's chicken alfredo pizza and 2 chocolate cupcakes, with a Propel and a Bubblr. 548 over on calories, protein short at 111 g, carbs over, sodium about 2,615 mg over (the pizza alone was about 3,200 mg). A higher next weigh-in would likely be water, not fat. No exercise reported." }, // fs:e-08cce2927ee7 fs:e-e9683e1e3eb4 fs:e-42ab7f264626 fs:e-5b9028564933 fs:e-691de6ea8426 fs:e-780d6eee4184
     { date: "Dec 8", calories: 2164, protein: 180, carbs: 179, fat: 79.5, sodium: 4470, note: "Food Snap day: a Chipotle steak and chicken bowl, a homemade chicken rice bowl, an egglife chicken wrap, Kwik Trip fried chicken, a Vitaminwater, a konjac drink and a Propel. 164 over on calories, protein nearly on target at 180 g, carbs and fat a bit over, sodium about 2,170 mg over (the Chipotle bowl was about 2,500 mg). A higher next weigh-in would likely be water, not fat. No exercise reported." }, // fs:e-a53445d4e17a fs:e-a6ca1f8ca23f fs:e-3d0eddb9d2ac fs:e-ccf3a67778ca fs:e-f432a2317a84 fs:e-a9d8eeff1559 fs:e-f92394222e21
     { date: "Dec 9", calories: 3075, protein: 182, carbs: 334.5, fat: 107.5, sodium: 3912, note: "Food Snap day: a beef, egg and sweet potato rice bowl, 2 hard boiled eggs, banana pudding, a Panda Express plate (brisket and teriyaki chicken, chow mein, rice), glazed donuts, chocolate cupcakes and a Bubbl'r. 1,075 over on calories, protein nearly on target at 182 g, carbs and fat well over, sodium about 1,610 mg over (the Panda plate was about 2,000 mg). A higher next weigh-in would likely be water, not fat. No exercise reported." }, // fs:e-d2a2ef915b64 fs:e-9136bb3352a4 fs:e-d88e32c9f21b fs:e-c63fb6718220 fs:e-311dd4791c99 fs:e-2b83625a8991 fs:e-7008d529df6a
+    { date: "Dec 10", calories: 1848, protein: 118.5, carbs: 245, fat: 43.3, sodium: 2809, note: "Food Snap day: a beef, sweet potato, rice and tortilla plate, a banana, a Market Sandwich buffalo chicken wrap (1,520 mg alone), a black coffee, a tiramisu cold brew and a Mocha Frappuccino bottle. 152 under on calories, protein short at 118.5 g, sodium about 510 mg over (the wrap was the main source). A higher next weigh-in would likely be water, not fat. No exercise reported." }, // fs:e-122dad69e96b fs:e-7c56c09e15bf fs:e-7c8bf5cb3da3 fs:e-8e6b3a48cf6c fs:e-6aa598a3adca fs:e-d4a16756d71c
   ];
 
   // Grocery list built from this week's actual data: every low-sodium day traced back to fresh,
