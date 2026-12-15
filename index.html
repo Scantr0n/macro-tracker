@@ -439,17 +439,20 @@
   };
 
   // Today (Dec 14, Monday): from Food Snap. App estimates and labels.
-  const todayMacros = { calories: 1072, protein: 66, carbs: 108.5, fat: 40, sodium: 2140 };
+  const todayMacros = { calories: 1922, protein: 112, carbs: 202.5, fat: 72, sodium: 2800 };
 
   const todayFoodLog = [
     { time: "1:03pm", item: "Chicken flatbread sub (SJU campus deli), 8 inch with grilled chicken, a little salami, provolone, veggies, olive oil and balsamic", detail: "Estimate from the note, low confidence (bread size and deli portions are guesses). Over the single-item sodium line, so a higher next weigh-in would likely be water. Total 792 kcal, 61g protein, 63.5g carb, 31g fat, 1695mg sodium", cal: 792 }, // fs:e-de1b695fa2f8
     { time: "1:20pm", item: "Banana pudding cup (Sexton)", detail: "Jack's numbers, same as his Dec 9 log (high confidence). Total 280 kcal, 5g protein, 45g carb, 9g fat, 250mg sodium", cal: 280 }, // fs:e-2c6b86e31cff
+    { time: "late evening", item: "Trader Joe's Mandarin Orange Chicken, air fried, half the bag (2 servings)", detail: "Jack's 320 kcal a serving matches the published label; macros from the 140g serving listing (21g protein, 24g carb, 16g fat, about 330mg sodium), medium confidence. Total 640 kcal, 42g protein, 48g carb, 32g fat, 660mg sodium", cal: 640 },
+    { time: "late evening", item: "Trader Joe's rice, 1 cup cooked", detail: "Jack's 210 kcal, matches the frozen jasmine rice listing. Total 210 kcal, 4g protein, 46g carb, 0g fat", cal: 210 },
   ];
 
   const drinksExercise = [
     { what: "Propel strawberry lemonade (16.9 oz)", detail: "Zero sugar, 0 kcal, about 190mg sodium (medium confidence)" }, // fs:e-74383964cc3d
     { what: "Pure Leaf unsweetened black tea (half of 18.5 oz)", detail: "0 kcal, about 5mg sodium" }, // fs:e-7c303ddefd16
-    { what: "Exercise", detail: "none reported yet today" },
+    { what: "Water (12 oz)", detail: "with dinner" },
+    { what: "Exercise", detail: "Soccer, played goalie about 1 hour, moderate: some running, diving and kicking" },
   ];
 
   // Past days, archived once the calendar rolls over — todayMacros above is always the live day.
