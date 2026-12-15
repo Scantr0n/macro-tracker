@@ -260,7 +260,7 @@
 
   <header>
     <h1>Macro &amp; Weight Tracker</h1>
-    <div class="updated">Updated Dec 14, 2026</div>
+    <div class="updated">Updated Dec 15, 2026</div>
   </header>
 
   <section class="stats">
@@ -438,25 +438,16 @@
     sodium: 2300,
   };
 
-  // Today (Dec 14, Monday): from Food Snap. App estimates and labels.
-  const todayMacros = { calories: 2061, protein: 113, carbs: 242.5, fat: 72, sodium: 3030 };
+  // Today (Dec 15, Tuesday): told to Claude in chat.
+  const todayMacros = { calories: 850, protein: 46, carbs: 94, fat: 32, sodium: 660 };
 
   const todayFoodLog = [
-    { time: "1:03pm", item: "Chicken flatbread sub (SJU campus deli), 8 inch with grilled chicken, a little salami, provolone, veggies, olive oil and balsamic", detail: "Estimate from the note, low confidence (bread size and deli portions are guesses). Over the single-item sodium line, so a higher next weigh-in would likely be water. Total 792 kcal, 61g protein, 63.5g carb, 31g fat, 1695mg sodium", cal: 792 }, // fs:e-de1b695fa2f8
-    { time: "1:20pm", item: "Banana pudding cup (Sexton)", detail: "Jack's numbers, same as his Dec 9 log (high confidence). Total 280 kcal, 5g protein, 45g carb, 9g fat, 250mg sodium", cal: 280 }, // fs:e-2c6b86e31cff
-    { time: "late evening", item: "Trader Joe's Mandarin Orange Chicken, air fried, half the bag (2 servings)", detail: "Jack's 320 kcal a serving matches the published label; macros from the 140g serving listing (21g protein, 24g carb, 16g fat, about 330mg sodium), medium confidence. Total 640 kcal, 42g protein, 48g carb, 32g fat, 660mg sodium", cal: 640 },
-    { time: "late evening", item: "Trader Joe's rice, 1 cup cooked", detail: "Jack's 210 kcal, matches the frozen jasmine rice listing. Total 210 kcal, 4g protein, 46g carb, 0g fat", cal: 210 },
-    { time: "12:40am, after soccer", item: "Dried mango, about 6 pieces", detail: "Estimate, about 40g, medium confidence (brand and piece size unknown). Total 130 kcal, 1g protein, 32g carb, 0g fat, 10mg sodium", cal: 130 },
-    { time: "12:40am, after soccer", item: "Korean drinkable konjac jelly, 1 pouch", detail: "Same as the Dec 8 log, 4 kcal a pouch. Total 4 kcal, 1g carb, 10mg sodium", cal: 4 },
+    { time: "logged 3:43pm", item: "Trader Joe's Mandarin Orange Chicken, the other half of the bag (2 servings)", detail: "Same numbers as the first half on Dec 14: 320 kcal a serving (140g), medium confidence. Total 640 kcal, 42g protein, 48g carb, 32g fat, 660mg sodium", cal: 640 },
+    { time: "logged 3:43pm", item: "Trader Joe's white rice, 1 cup cooked", detail: "Same as Dec 14. Total 210 kcal, 4g protein, 46g carb, 0g fat", cal: 210 },
   ];
 
   const drinksExercise = [
-    { what: "Propel strawberry lemonade (16.9 oz)", detail: "Zero sugar, 0 kcal, about 190mg sodium (medium confidence)" }, // fs:e-74383964cc3d
-    { what: "Pure Leaf unsweetened black tea (half of 18.5 oz)", detail: "0 kcal, about 5mg sodium" }, // fs:e-7c303ddefd16
-    { what: "Water (12 oz)", detail: "with dinner" },
-    { what: "BUBBL'R peach sparkling water (12 oz can)", detail: "5 kcal, 7g carb, 0g sugar, 20mg sodium, about 69mg caffeine (brand's general figure)" },
-    { what: "Propel strawberry", detail: "Zero sugar, 0 kcal, about 190mg sodium (bottle size assumed 16.9 oz). Logged as a second Propel, separate from the strawberry lemonade one" },
-    { what: "Exercise", detail: "Soccer, played goalie about 1 hour, moderate: some running, diving and kicking" },
+    { what: "Water (about 16 oz so far)", detail: "As of 3:43pm" },
   ];
 
   // Past days, archived once the calendar rolls over — todayMacros above is always the live day.
@@ -590,6 +581,7 @@
     { date: "Dec 10", calories: 1848, protein: 118.5, carbs: 245, fat: 43.3, sodium: 2809, note: "Food Snap day: a beef, sweet potato, rice and tortilla plate, a banana, a Market Sandwich buffalo chicken wrap (1,520 mg alone), a black coffee, a tiramisu cold brew and a Mocha Frappuccino bottle. 152 under on calories, protein short at 118.5 g, sodium about 510 mg over (the wrap was the main source). A higher next weigh-in would likely be water, not fat. No exercise reported." }, // fs:e-122dad69e96b fs:e-7c56c09e15bf fs:e-7c8bf5cb3da3 fs:e-8e6b3a48cf6c fs:e-6aa598a3adca fs:e-d4a16756d71c
     { date: "Dec 11", calories: 1117, protein: 47, carbs: 103, fat: 55, sodium: 1962, note: "Food Snap day, partial: a black K-cup coffee, a Brisk Sweet Iced Tea, then late night an SJU buffalo chicken sub (1,262 mg alone, over the single-item line) and SJU corn chips with street corn dip. Well under on calories (883 under) and protein short at 47 g, sodium under target. No exercise reported." }, // fs:e-36cd68c2208c fs:e-ff1d764a9610 fs:e-2e8205478d66 fs:e-1e3745ded98e
     { date: "Dec 12", calories: 1945, protein: 121, carbs: 176, fat: 85.4, sodium: 5501, note: "Food Snap day: Taco Bell (Butter Chicken Chalupa, Butter Chicken Quesadilla, Chicken Enchilada Burrito) with a banana, then a Chick-fil-A dinner (two grilled nuggets 8 ct, small mac and cheese, two Zesty Buffalo sauces). 55 under on calories, protein short at 121 g, sodium about 3,200 mg over (the quesadilla and burrito were each over 1,100 mg). A higher next weigh-in would likely be water, not fat. No exercise reported." }, // fs:e-ac7d90ea7f43 fs:e-d13698059a05 fs:e-4d2465cff911 fs:e-6b887658607c fs:e-fc52d213c7e8 fs:e-57cb916bc325 fs:e-aeab0f2b487b
+    { date: "Dec 14", calories: 2061, protein: 113, carbs: 242.5, fat: 72, sodium: 3030, note: "SJU deli chicken flatbread sub, a banana pudding cup, half a bag of Trader Joe's Mandarin Orange Chicken with a cup of TJ's rice, then dried mango and a konjac jelly after soccer. 61 over on calories, protein short at 113 g, sodium about 730 mg over (the deli sub was most of it). About an hour of soccer in goal." },
   ];
 
   // Grocery list built from this week's actual data: every low-sodium day traced back to fresh,
