@@ -260,7 +260,7 @@
 
   <header>
     <h1>Macro &amp; Weight Tracker</h1>
-    <div class="updated">Updated Dec 16, 2026</div>
+    <div class="updated">Updated Dec 17, 2026</div>
   </header>
 
   <section class="stats">
@@ -438,15 +438,17 @@
     sodium: 2300,
   };
 
-  // Today (Dec 16, Wednesday): from the Food Snap app.
-  const todayMacros = { calories: 1186, protein: 46.8, carbs: 103.5, fat: 64.9, sodium: 1522 };
+  // Today (Dec 17, Thursday): from the Food Snap app.
+  const todayMacros = { calories: 1313, protein: 47.3, carbs: 150.1, fat: 61.8, sodium: 2629 };
 
   const todayFoodLog = [
-    { time: "logged 3:05pm", item: "Pad Med Cashews chicken with rice. Lunch at Ruam Mit Thai: #37 Pad Med Cashews with chicken, full plate, plus 1 cup steamed white rice", detail: "Estimate, low confidence (restaurant portion is a guess). Pad Med Cashews 760 kcal, 40g protein, 38g carb, 50g fat, 1,500mg sodium; rice 205 kcal, 4.3g protein, 45g carb. Total 965 kcal, 44.3g protein, 83g carb, 50.4g fat, 1,502mg sodium", cal: 965 }, // fs:e-fcaa2f0c069f
-    { time: "logged 3:05pm", item: "2 Venchi filled chocolates (1 stracciatella about 20 g, 1 panna cotta caramel praline about 17 g)", detail: "Calories from Jack's numbers (125 and 96), macros estimated. Total 221 kcal, 2.5g protein, 20.5g carb, 14.5g fat, 20mg sodium", cal: 221 }, // fs:e-752929d79369
+    { time: "6:05pm", item: "Chipotle chicken bowl with guac: chicken, white rice, fajita veggies, guacamole, tomatillo green salsa, pico, roasted corn salsa, romaine. No beans, no tortilla", detail: "Built from Chipotle menu components at one serving each (catalog), medium confidence. 765 kcal, 42g protein, 78g carb, 34.5g fat, 2,320mg sodium. Over the 900 mg single-item line, so a higher next weigh-in would likely be water, not fat", cal: 765 }, // fs:e-36c540a29eee
+    { time: "6:05pm", item: "Chipotle chips, about a third of a regular side (about 11 chips)", detail: "Scaled from the Chipotle menu regular chips side (catalog), medium confidence. 178 kcal, 2.3g protein, 24.1g carb, 8.3g fat, 129mg sodium", cal: 178 }, // fs:e-a30e7bffa677
+    { time: "6:05pm", item: "1 Target Favorite Day monster cookie (57 g)", detail: "Calories and fat from Jack's label note (label), high confidence; protein, carbs and sodium estimated. 250 kcal, 3g protein, 30g carb, 13g fat, 160mg sodium", cal: 250 }, // fs:e-4076e591c6ff
   ];
 
   const drinksExercise = [
+    { what: "2 homemade coffees (Caribou medium roast K-cups) with about 2 tbsp Chobani sweet vanilla creamer each", detail: "Catalog estimate, medium confidence. 120 kcal, 0g protein, 18g carb, 6g fat, 20mg sodium" }, // fs:e-ddd7c657dc30
   ];
 
   // Past days, archived once the calendar rolls over — todayMacros above is always the live day.
@@ -582,6 +584,7 @@
     { date: "Dec 12", calories: 1945, protein: 121, carbs: 176, fat: 85.4, sodium: 5501, note: "Food Snap day: Taco Bell (Butter Chicken Chalupa, Butter Chicken Quesadilla, Chicken Enchilada Burrito) with a banana, then a Chick-fil-A dinner (two grilled nuggets 8 ct, small mac and cheese, two Zesty Buffalo sauces). 55 under on calories, protein short at 121 g, sodium about 3,200 mg over (the quesadilla and burrito were each over 1,100 mg). A higher next weigh-in would likely be water, not fat. No exercise reported." }, // fs:e-ac7d90ea7f43 fs:e-d13698059a05 fs:e-4d2465cff911 fs:e-6b887658607c fs:e-fc52d213c7e8 fs:e-57cb916bc325 fs:e-aeab0f2b487b
     { date: "Dec 14", calories: 2061, protein: 113, carbs: 242.5, fat: 72, sodium: 3030, note: "SJU deli chicken flatbread sub, a banana pudding cup, half a bag of Trader Joe's Mandarin Orange Chicken with a cup of TJ's rice, then dried mango and a konjac jelly after soccer. 61 over on calories, protein short at 113 g, sodium about 730 mg over (the deli sub was most of it). About an hour of soccer in goal." },
     { date: "Dec 15", calories: 2278, protein: 128.5, carbs: 206.5, fat: 106, sodium: 2270, note: "Trader Joe's Mandarin Orange Chicken (the other half of the bag) with a cup of TJ's rice, a Kwik Trip Minh egg roll, teriyaki chicken thighs with rice and green beans, and 5 small Italian chocolates. Drinks: water, a Vitaminwater Zero and a Kirkland energy drink, no soda for over a week. 278 over on calories, protein short at 128.5 g, sodium just under target (2,270 mg). No exercise reported." }, // fs:e-f1011b4f1db8 fs:e-245623ebdf59 fs:e-979946e3d9a6 fs:e-c10e54740ab6 fs:e-94cb96c1d9ab fs:e-d0de8dd965d0
+    { date: "Dec 16", calories: 1186, protein: 46.8, carbs: 103.5, fat: 64.9, sodium: 1522, note: "Food Snap day, partial (logged at 3:05pm): a Ruam Mit Thai Pad Med Cashews chicken lunch with a cup of rice (estimate, low confidence) and 2 Venchi filled chocolates. 814 under on calories and protein far short at 46.8 g, sodium under target at 1,522 mg though the lunch alone was about 1,500 mg, right at the single-item line. No exercise reported." }, // fs:e-fcaa2f0c069f fs:e-752929d79369
   ];
 
   // Grocery list built from this week's actual data: every low-sodium day traced back to fresh,
