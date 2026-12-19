@@ -260,7 +260,7 @@
 
   <header>
     <h1>Macro &amp; Weight Tracker</h1>
-    <div class="updated">Updated Dec 18, 2026</div>
+    <div class="updated">Updated Dec 19, 2026</div>
   </header>
 
   <section class="stats">
@@ -438,16 +438,18 @@
     sodium: 2300,
   };
 
-  // Today (Dec 18, Friday): from the Food Snap app.
-  const todayMacros = { calories: 435, protein: 7.5, carbs: 77, fat: 12, sodium: 315 };
+  // Today (Dec 19, Saturday): from the Food Snap app.
+  const todayMacros = { calories: 820, protein: 70, carbs: 41, fat: 43, sodium: 2975 };
 
   const todayFoodLog = [
-    { time: "11:51am", item: "Roasted potatoes and onion (bowl plus 7 extra potato pieces)", detail: "Estimate, low confidence. About 22 potato pieces and 5 onion wedges, oil from roasting counted in the fat; sodium depends on seasoning. 375 kcal, 7.5g protein, 68g carb, 9g fat, 305mg sodium", cal: 375 }, // fs:e-efb3aca70cd2
+    { time: "3:15pm", item: "Chick-fil-A grilled nuggets, two 8-counts", detail: "From the saved catalog estimate. 260 kcal, 50g protein, 2g carb, 6g fat, 880mg sodium", cal: 260 }, // fs:e-196f8213fc07
+    { time: "3:15pm", item: "Chick-fil-A Zesty Buffalo sauce x2", detail: "From the saved catalog estimate. 50 kcal, 0g protein, 2g carb, 5g fat, 780mg sodium", cal: 50 }, // fs:e-248bd00372c3
+    { time: "3:15pm", item: "Chick-fil-A mac and cheese, medium", detail: "From the saved catalog estimate. 450 kcal, 20g protein, 28g carb, 29g fat, 1,250mg sodium", cal: 450 }, // fs:e-dc514abdc198
   ];
 
   const drinksExercise = [
-    { what: "Home coffee (Caribou K-cup, Chobani creamer)", detail: "Catalog estimate, medium confidence. 60 kcal, 0g protein, 9g carb, 3g fat, 10mg sodium" }, // fs:e-6a1ca9009e27
-    { what: "Water, about 10 oz", detail: "0 kcal" }, // fs:e-6b014100fef6
+    { what: "Home coffee (Caribou K-cup, Chobani creamer)", detail: "Catalog estimate, medium confidence. 60 kcal, 0g protein, 9g carb, 3g fat, 10mg sodium" }, // fs:e-4526ac16ac13
+    { what: "Dr Pepper Zero Sugar", detail: "0 kcal, 55mg sodium" }, // fs:e-ac78c219db7e
   ];
 
   // Past days, archived once the calendar rolls over — todayMacros above is always the live day.
@@ -585,6 +587,7 @@
     { date: "Dec 15", calories: 2278, protein: 128.5, carbs: 206.5, fat: 106, sodium: 2270, note: "Trader Joe's Mandarin Orange Chicken (the other half of the bag) with a cup of TJ's rice, a Kwik Trip Minh egg roll, teriyaki chicken thighs with rice and green beans, and 5 small Italian chocolates. Drinks: water, a Vitaminwater Zero and a Kirkland energy drink, no soda for over a week. 278 over on calories, protein short at 128.5 g, sodium just under target (2,270 mg). No exercise reported." }, // fs:e-f1011b4f1db8 fs:e-245623ebdf59 fs:e-979946e3d9a6 fs:e-c10e54740ab6 fs:e-94cb96c1d9ab fs:e-d0de8dd965d0
     { date: "Dec 16", calories: 1186, protein: 46.8, carbs: 103.5, fat: 64.9, sodium: 1522, note: "Food Snap day, partial (logged at 3:05pm): a Ruam Mit Thai Pad Med Cashews chicken lunch with a cup of rice (estimate, low confidence) and 2 Venchi filled chocolates. 814 under on calories and protein far short at 46.8 g, sodium under target at 1,522 mg though the lunch alone was about 1,500 mg, right at the single-item line. No exercise reported." }, // fs:e-fcaa2f0c069f fs:e-752929d79369
     { date: "Dec 17", calories: 1313, protein: 47.3, carbs: 150.1, fat: 61.8, sodium: 2629, note: "Food Snap day, partial: 2 home coffees with Chobani creamer, a Chipotle chicken bowl with guac (2,320 mg alone, over the single-item line), about a third of a side of chips and a Target monster cookie. 687 under on calories, protein far short at 47 g, sodium about 330 mg over. A higher next weigh-in would likely be water, not fat. No exercise reported." }, // fs:e-36c540a29eee fs:e-a30e7bffa677 fs:e-4076e591c6ff fs:e-ddd7c657dc30
+    { date: "Dec 18", calories: 3480, protein: 101, carbs: 429, fat: 132.5, sodium: 6820, note: "Food Snap day: roasted potatoes and onion, a Chipotle brisket and carnitas burrito (about 2,950 mg sodium alone), a Taco Bell chicken enchilada burrito and most of a Luxe Cravings Box (about 2,100 mg), an orange jelly cup, 3 mini chocolate chip cookies, a 16 oz IPA at the Wild game, a home coffee, zero sugar Baja Blast and root beer, and about 42 oz of water. 1,480 over on calories, protein short at 101 g, sodium about 4,520 mg over. A higher next weigh-in would likely be water, not fat. No exercise reported." }, // fs:e-efb3aca70cd2 fs:e-6a1ca9009e27 fs:e-6b014100fef6 fs:e-fb311971e03e fs:e-d355d331f6f6 fs:e-221990f137da fs:e-e152ff6890cb fs:e-72c8f94a1d8a fs:e-532d517b670c fs:e-cd30f0e39688 fs:e-ebf053ca28b1 fs:e-7fd6e0c78af4
   ];
 
   // Grocery list built from this week's actual data: every low-sodium day traced back to fresh,
