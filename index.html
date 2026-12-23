@@ -260,7 +260,7 @@
 
   <header>
     <h1>Macro &amp; Weight Tracker</h1>
-    <div class="updated">Updated Dec 22, 2026</div>
+    <div class="updated">Updated Dec 23, 2026</div>
   </header>
 
   <section class="stats">
@@ -438,20 +438,11 @@
     sodium: 2300,
   };
 
-  // Today (Dec 22, Tuesday): from the Food Snap app.
-  const todayMacros = { calories: 1620, protein: 62.5, carbs: 179.7, fat: 72.4, sodium: 1891 };
+  // Today (Dec 23, Wednesday): from the Food Snap app.
+  const todayMacros = { calories: 60, protein: 0, carbs: 9, fat: 3, sodium: 10 };
 
   const todayFoodLog = [
-    { time: "12:26pm", item: "Egg bake with 2 slices of sourdough", detail: "Corrected by Jack: no cheese, and 2 slices is 120 kcal on the bag. Egg bake is a photo estimate, about 250 kcal. 373 kcal, 18g protein, 37g carb, 16.5g fat, 820mg sodium", cal: 373 }, // fs:e-648701cf63e1 fs:e-9c459bec65cf
-    { time: "1:01pm", item: "Coffee, Caribou K-cup with Chobani creamer", detail: "From the saved catalog estimate. 60 kcal, 0g protein, 9g carb, 3g fat, 10mg sodium", cal: 60 }, // fs:e-d59e154d5134
-    { time: "1:01pm", item: "Coffee, Caribou K-cup with Chobani creamer (second cup)", detail: "From the saved catalog estimate. 60 kcal, 0g protein, 9g carb, 3g fat, 10mg sodium", cal: 60 }, // fs:e-2dd783b3199c
-    { time: "3:44pm", item: "Chicken fajita rice bowl", detail: "Toast removed by Jack (4 slices total today, counted with the egg bake). Rice about 1.25 cups, chicken about 3 oz, peppers and onion. 450 kcal, 32.4g protein, 67g carb, 5g fat, 505mg sodium", cal: 450 }, // fs:e-4c558369d07e
-    { time: "evening", item: "Lindor milk chocolate truffles x5 (2 peppermint, 2 hot cocoa, 1 milk chocolate)", detail: "From the saved label. 365 kcal, 3.5g protein, 26.5g carb, 28.5g fat, 50mg sodium", cal: 365 }, // fs:e-47595677e58d
-    { time: "evening", item: "Mini polar bear chocolate, white cream x2", detail: "From the saved estimate. 100 kcal, 1g protein, 12g carb, 6g fat, 20mg sodium", cal: 100 }, // fs:e-53ef376ff615
-    { time: "evening", item: "Saltine crackers x8", detail: "From the saved estimate. 112 kcal, 1.6g protein, 19.2g carb, 2.4g fat, 216mg sodium", cal: 112 }, // fs:e-12a49576f185
-    { time: "evening", item: "Sharp white cheddar, about 1 oz", detail: "From the saved estimate. 100 kcal, 6g protein, 0g carb, 8g fat, 180mg sodium", cal: 100 }, // fs:e-a111b8f33962
-    { time: "evening", item: "Coke Zero Sugar Cherry", detail: "From the saved label. 0 kcal, 40mg sodium", cal: 0 }, // fs:e-f76b5625a1fd
-    { time: "evening", item: "Diet Coke", detail: "From the saved estimate. 0 kcal, 40mg sodium", cal: 0 }, // fs:e-9dcc37a6ca30
+    { time: "1:39pm", item: "Coffee, Caribou K-cup with Chobani creamer (liquids only today)", detail: "From the saved catalog estimate. 60 kcal, 0g protein, 9g carb, 3g fat, 10mg sodium", cal: 60 }, // fs:e-8ba8db84ec91
   ];
 
   const drinksExercise = [
@@ -596,6 +587,7 @@
     { date: "Dec 19", calories: 1610, protein: 104, carbs: 149, fat: 67, sodium: 4655, note: "Food Snap day: Chick-fil-A at 3:15pm (two grilled nugget 8-counts, two Zesty Buffalo sauces, medium mac and cheese), then late night salami, 2 sourdough slices, green beans with butter and garlic and a P.F. Chang's beef and broccoli bowl, with a home coffee, a Dr Pepper Zero and a Cherry Coke Zero. 390 under on calories, protein short at 104 g, sodium about 2,355 mg over (the Chick-fil-A meal was about 2,900 mg). A higher next weigh-in would likely be water, not fat. No exercise reported." }, // fs:e-196f8213fc07 fs:e-248bd00372c3 fs:e-dc514abdc198 fs:e-0765284cc77c fs:e-319cdb10769a fs:e-24024869e3e3 fs:e-3e64fa40ddd6 fs:e-4526ac16ac13 fs:e-ac78c219db7e fs:e-f4a6712124e2
     { date: "Dec 20", calories: 1739, protein: 83.6, carbs: 214.5, fat: 59.2, sodium: 1992, note: "Food Snap day: a home fajita bowl (rice, chicken fajita with sour cream and hot sauce), 2 sourdough slices, Lay's All Dressed chips, a stroopwafel, a meringue and a Halo Top pint, with a home coffee, a Dasani and three Coke Zero Cherries. 261 under on calories, protein far short at 83.6 g, sodium under target at 1,992 mg. No exercise reported." }, // fs:e-f6a588424063 fs:e-368525f1495a fs:e-a3cdd6532b69 fs:e-bafaa6eb8ef5 fs:e-a9d9f739c3c1 fs:e-4b41cdf2c656 fs:e-77d7f14793ce fs:e-1fada6791dd3
     { date: "Dec 21", calories: 1240, protein: 72.4, carbs: 133.6, fat: 43.5, sodium: 2045, note: "Food Snap day: coffee and egg bake, then a chicken fajita rice bowl with 2 toast, sour cream and Coke Zero Cherry. Sodium was just under target." },
+    { date: "Dec 22", calories: 4360, protein: 145.5, carbs: 523.7, fat: 186.4, sodium: 8221, note: "Food Snap day: egg bake and sourdough, coffee x2, chicken fajita rice bowl, Lindor truffles and snacks, then a big Taco Bell run after poker around 2:30am (Beefy Potato Loaded Griller, 2 Crunchwrap Supreme, 2 Beefy 5-Layer, chips and cheese). Well over on calories, carbs, fat and sodium, so a water-up weigh-in is likely and normal; about 32 oz water logged." }, // fs:e-648701cf63e1 fs:e-9c459bec65cf fs:e-d59e154d5134 fs:e-2dd783b3199c fs:e-4c558369d07e fs:e-47595677e58d fs:e-53ef376ff615 fs:e-12a49576f185 fs:e-a111b8f33962 fs:e-f76b5625a1fd fs:e-9dcc37a6ca30  fs:e-db9cb063276b fs:e-8aab32c91472 fs:e-84eaafd1174c fs:e-ebf4fb1d2105 fs:e-4249c612f322
   ];
 
   // Grocery list built from this week's actual data: every low-sodium day traced back to fresh,
