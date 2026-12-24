@@ -439,13 +439,20 @@
   };
 
   // Today (Dec 23, Wednesday): from the Food Snap app.
-  const todayMacros = { calories: 60, protein: 0, carbs: 9, fat: 3, sodium: 10 };
+  const todayMacros = { calories: 1130, protein: 37.6, carbs: 113.5, fat: 59.3, sodium: 1602 };
 
   const todayFoodLog = [
     { time: "1:39pm", item: "Coffee, Caribou K-cup with Chobani creamer (liquids only today)", detail: "From the saved catalog estimate. 60 kcal, 0g protein, 9g carb, 3g fat, 10mg sodium", cal: 60 }, // fs:e-8ba8db84ec91
+    { time: "3:56pm", item: "Second home coffee, Caribou K-cup with Chobani creamer", detail: "From the saved catalog. 60 kcal, 0g protein, 9g carb, 3g fat, 10mg sodium", cal: 60 }, // fs:e-58ba64369d0d
+    { time: "3:56pm", item: "Tiny Christmas pecan caramel cookie", detail: "Estimate from Jack's own 60 kcal. 0.7g protein, 7.5g carb, 3.2g fat, 35mg sodium", cal: 60 }, // fs:e-26276464e2a6
+    { time: "4:30pm", item: "Egg bake, 2 paper bowls (egg, potato, cream, Italian sausage, no cheese)", detail: "Jack's per-bowl numbers x2. 28g protein, 24g carb, 32g fat, 960mg sodium (just over the 900 mg line)", cal: 500 }, // fs:e-a5f8b9a173bd
+    { time: "4:30pm", item: "Sourdough toast, 2 large slices, with sriracha drizzle", detail: "Toast from the saved label (120 kcal, 4g protein, 24g carb, 240mg sodium); sriracha 1 tsp from the catalog (5 kcal, 100mg sodium)", cal: 125 }, // fs:e-3ada8cacf430 fs:e-e9622176ed41
+    { time: "4:30pm", item: "Homemade Christmas sweets (5 pieces)", detail: "Peanut butter blossom 120, Andes mint thin 25, tiny Andes mint cookie 50, small peppermint cookie 70, tiny pecan caramel cookie 60. Calories are Jack's; other macros estimated (4.9g protein, 39g carb, 17.6g fat, 167mg sodium)", cal: 325 }, // fs:e-004d85e9829a
   ];
 
   const drinksExercise = [
+    { what: "Coke Zero Sugar Cherry, 12 oz can (3:56pm)", detail: "0 kcal, 40mg sodium. Saved catalog row" }, // fs:e-a1a747793aa9
+    { what: "Coke Zero Sugar Cherry, 12 oz can, second of the day (6:15pm)", detail: "0 kcal, 40mg sodium. Saved catalog row" }, // fs:e-29cda4503cc7
   ];
 
   // Past days, archived once the calendar rolls over — todayMacros above is always the live day.
